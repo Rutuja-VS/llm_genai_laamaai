@@ -1,0 +1,713 @@
+User Query,LDA Discovered Topics,Detected Topic,Generated Summary,Reference Summary,ROUGE-1,ROUGE-2,ROUGE-L,Weighted Rouge Score,Cosine Similarity,RMS Error,Precision,Recall,F1 Score,R1 Precision,R1 Recall,R1 F1 Score,R2 Precision,R2 Recall,R2 F1 Score,RL Precision,RL Recall,RL F1 Score
+"Between 126.5 million and 128.5 million Americans cast ballots in this year's presidential election, shattering the 2004 mark of 122.2 million, with a record 2.9 million voters casting ballots in Missouri. Successful Democratic get-out-the-vote initiatives contributed to the high turnout, which was credited to Democrat Barack Obama's campaign building a sophisticated organization at local levels in key states that energized voters to register and cast early ballots. Nationwide, early votes totaled at least 31.7 million in at least 30 early voting states. The percentage of registered voters casting ballots this year is projected at 60.7 to 61.7 percent, a figure much lower than the modern-day record set in 1960 - 67 percent. In contrast, other democracies like Germany, Canada, Britain, and France have impartial voting agencies that run elections, producing accurate and rapid results with rare complaints of voter fraud or suppression. In the United States, however, politicians often have a say in the administration of elections, which can lead to disputes over voting schedules and locations.","Topic 1:  | Keywords: election, said, hawaii, day, vote, polls, candidates, voters, cast, 2008
+Topic 2:  | Keywords: state, new, turnout, said, percent, october, vote, data, jersey, don
+Topic 3:  | Keywords: ballots, states, said, absentee, cast, early, state, million, voting, voters
+Topic 4:  | Keywords: registered, 000, democrats, republicans, party, state, voters, percent, republican, early
+Topic 5:  | Keywords: voting, early, voters, turnout, ballots, state, vote, just, 2004, 000
+",5,"Early voting trends in the US are indicating a significant shift in the way Americans cast their ballots, with 35 states, including the District of Columbia, now allowing early voting. According to Paul Gronke, a professor of Political Science, the rate of early voting has risen from 22% in 2004 to over 30% in 2008. This election season, early voting has been particularly notable in Iowa, where the Democratic push to turn out voters, especially young voters, appears to be paying off. In states like Ohio, heavy turnout has been reported in urban areas that were crucial to Obama's 2008 victory. While GOP turnout increased in only eight surveyed states, Democrats are using early voting to counter the influence of super PAC dollars. Early voting has also changed the way campaigns operate, with voter contact programs being adjusted to account for the new voting patterns. With over 130 million Americans expected to vote early, surpassing the 2008 mark, the impact of early voting on turnout is mixed, but it has increased voter participation in some areas, such as Multnomah County, Oregon. As the deadline for early voting passes in key states like Ohio, officials are bracing for high turnout, and the youth vote is being closely watched, with some areas reporting a remarkable 90% voter turnout.","Report: About 127 million votes cast, shattering 2004 record .
+Turnout percentage about 61 percent, compared with 1960's 67 percent .
+Early voting tracker: 31.7 million voted early in at least 30 early voting states .
+Another expert's estimate projects nearly 131 million Americans voted . Of the two million ballots cast early, a quarter of a million were cast in Iowa .
+Trends show registered Democrats voting early more than Republicans in Iowa .
+Republicans could close the gap in Iowa with strong Election Day and early voter turnout .
+Up to 40% of eligible voters could cast their ballots early in 2012 . 2: Number of states with all mail-in voting.
+3: Days before the election set aside for Ohioans to vote in person.
+30.3: Percent of voters nationwide who voted early in 2008.
+8.12 million: The estimated number of people who have already voted as of October 25 . In 2004, 22% of Americans voted early and that rate rose to 34% in 2008 .
+Early voting has changed the times when voters hit the polls, and changed the way campaigns run .
+While voters are taking advantage of early voting, impact on turnout is mixed and can cost governments more .
+400,000 voters were disenfranchised in 2008 because they improperly filled out their absentee ballots . More people have voted early in at least 10 states compared with 2010 .
+Nationally at least 16.4 million ballots have been cast in 31 states .
+Women have cast 55 percent of the early vote, two points higher than 2010 .
+Louisiana had largest increase  with early turnout 181 per cent of 2010 figure . NEW: New York governor says voters can cast ballots in any precinct .
+NEW: ""I am really tired, but it is worth it,"" says a woman in line In Miami .
+A judge will hear arguments over provisional ballots in Ohio on Wednesday .
+New Jersey allows electronic ballots for storm-stricken towns . John Avlon: Rank-and-file votes lower than in the past, a bad omen for Mitt Romney and GOP .
+GOP turnout flat-lined in some states, Avlon says, and went downhill in Florida, Nevada .
+Avlon points to polarization, the effect of negative ads and dissatisfaction with candidates .
+More bad news, he says: No candidate is likely to appeal to independents, centrists . As much as 30% of the vote could come from early balloting .
+Obama's next attorney general could be an LGBT trailblazer .
+Carly Fiorina thinking about a 2016 GOP presidential bid . Based on 2008 numbers, Hawaii needs 11,466 new voters to jump out of last place .
+The state had the lowest voter turnout in 2008, making it the subject of a CNN series .
+CNN's Change the List hopes to try to increase voter turnout in the islands .
+John Sutter: New get-out-the-vote efforts could lead to increased participation . Young voters paved the way for Obama to win Iowa caucuses in 2008, John Della Volpe says .
+Recent survey shows 23% of 18- to 29-year-olds ""definitely"" plan to vote in November .
+Young voters do not see midterm elections offering legitimate choices, he says .",0.3689,0.0849,0.153,0.2023,0.8403,0.0288,0.4427,0.2117,0.2864,,,,,,,,,
+"As the world marks the centennial of the First World War, a century later, a regional conflict in Eastern Europe threatens to entangle the world's leading powers. The situation in Ukraine is perilous, with Russia, the largest country in the world, possessing thousands of nuclear weapons and a ruthlessly determined leader motivated by nationalism and an imperial drive. Ukraine, an ally that fought alongside the US in Iraq and Afghanistan, is now threatened with conquest by a stronger neighbor against which it cannot defend itself. The conflict began when Russia-backed terrorists started a war in Ukraine, leading to heavy losses for Ukrainian military forces and reports of pro-Russian thugs shooting women and children. Ukrainian President Petro Poroshenko has proposed decentralization of power as part of his peace plan, which includes more freedom, economic autonomy, and opportunities for regional languages. Despite Ukraine's willingness to resolve the crisis through negotiations and compromises, the conflict has escalated, including the downing of a Malaysia Airlines Boeing 777 on July 17, killing almost 300 people. As the West ponders what to do, Europeans are beginning to think about the 1930s and the origins of World War II, considering what the end of Ukraine might mean for their own European system, and the consequences of removing a state from Europe.","Topic 1:  | Keywords: russia, ukrainian, ukraine, said, president, russian, obama, sanctions, putin, military
+Topic 2:  | Keywords: world, war, states, united, like, western, leaders, years, putin, means
+Topic 3:  | Keywords: ukraine, russian, russia, people, war, terrorists, united, crimea, 17, union
+Topic 4:  | Keywords: ukraine, security, clear, conflict, make, putin, missile, new, high, recent
+Topic 5:  | Keywords: russian, ukraine, international, putin, russia, said, war, right, country, missile
+",1,"The situation in Ukraine has taken a perilous turn, with the downing of a Boeing 777 plane sparking widespread condemnation and calls for action against Russia. The US and European leaders have imposed sanctions on Russia, but many argue that these measures are insufficient and that more needs to be done to hold Russian President Vladimir Putin accountable. Senator John McCain has been vocal in his criticism of the Obama administration's response, arguing that the US should provide military assistance to Ukraine and impose tougher sanctions on Russia. McCain warned that if Russia or its proxies were responsible for downing the plane, ""there would be hell to pay."" The Ukrainian government has also called for international support, citing evidence that Russian-backed separatists are responsible for the violence in eastern Ukraine. Despite the tensions, Western leaders still seek Putin's cooperation, but many experts believe that this approach is misguided and that Russia must be held to account for its actions. The international community is urging a full and transparent investigation into the downing of the plane, and there are growing calls for sectoral sanctions and other measures to reduce dependence on Russia. As the situation continues to escalate, the world is watching with bated breath, with many fearing that the conflict could have far-reaching consequences for global stability.","Newt Gingrich: A century ago, no one expected events in Eastern Europe to trigger war .
+He says the Ukraine crisis requires careful thinking about correct U.S. policy .
+Gingrich says too timid policy could invite Russian expansionism .
+He says sanctions are unlikely to work, and clumsy tactics could backfire . Ukrainian President Petro Poroshenko says rebels are not separatists .
+In interview with CNN, Poroshenko calls them ""terrorists""
+He compares downing of Malaysia Airlines Flight 17 to 9/11 .
+He denies Russian suggestions that a Ukrainian jet may have downed the plane . Vice President Biden says the plane was apparently shot down .
+No matter who did it, the tragedy has big repercussions .
+What has been regional unrest now is an international conflict .
+A U.S.-Russia diplomatic showdown seems certain to worsen . Ambassador: Russian aggression against Ukraine has been challenge to peace .
+Olexander Motsyk: Russia has disregarded provisions of Budapest Memorandum .
+Time for Ukraine to rethink relationship with NATO, he says . Pavlo Klimkin: With downing of MH17, price of peace in eastern Ukraine already too high .
+Klimkin: Ukrainians know bitterness of loss, share grief with families of the deceased .
+He says the guilty must be promptly punished . U.S. president warns Vladimir Putin that he knows support for militant groups in Ukraine have had 'a steady stream of support from Russia'
+But he stopped short of language Hillary Clinton used – she said Friday that the U.S. should 'put Putin on notice'
+Obama warned that the U.S. could 'increase the costs we impose on them' via economic sanctions, 'and we will do so'
+Russia's president has called the idea of involvement by his government or its proxies 'stupidity'
+Obama identified a single U.S. citizen who he said was on the flight .
+He addressed the missile attack on Malaysia Airlines flight 17 nearly 24 hours after his disastrously flippant and brief remarks on Thursday . Alexander Motyl: Crimea vote a joke: Many believe war with Russia inevitable .
+He says when Yanukovych was overthrown, Ukrainian-Americans were euphoric .
+Motyl: Then Putin made threats; Russia stole Crimea and massed troops at border .
+Motyl: Ukrainian-Americans fear for friends and relatives in Ukraine . Yuri Yarim-Agaev: The West's response to Putin's Ukraine policy has been murky .
+He says some are looking to Putin as a potential peacemaker in Ukraine battle .
+Author: Putin is the cause of the Ukraine conflict and should be treated that way .
+He says the West needs to take a much firmer stance against Russia's actions . Andrew Kuchins: Jet's downing must awaken U.S., Europe to danger of Russia-Ukraine war .
+Focus should be on Ukraine's ability to defend sovereignty, not Russian sanctions, he says .
+He says sanctions over Russia's help to rebels will help Putin whip up nationalism .
+Kuchins: Diplomacy needed to de-escalate crisis; Putin won't allow himself to lose face . Ukraine 'has the right not to have its territorial integrity impugned,' says PM .
+He told Warrington voters he would use economic measures against Russia .
+Comments came as G7 nations denounced Russian president Vladimir Putin .",0.3351,0.0738,0.1335,0.1808,0.6585,0.0422,0.4286,0.2014,0.274,,,,,,,,,
+"Atul Gawande, a surgeon at Brigham and Women's Hospital in Boston and researcher at Harvard University, pointed out that in the years before penicillin came into wide use in the 1940s, medicine couldn't do much for many sick patients, with doctors often being rewarded for being cowboys, daring and self-sufficient. Today, medical knowledge has exploded, and doctors increasingly specialize in a field to absorb relevant information, often treating patients with a team of up to 15 doctors, nurses, and therapists. However, this has led to issues such as 40 percent of coronary artery disease patients receiving incomplete or inappropriate care and 2 million people picking up infections in hospitals due to hygiene practices. Gawande emphasized the need for doctors to function as members of a team, like those in an auto racing pit crew. Meanwhile, at Georgetown University Hospital, Subha Madhavan is working to improve patient intake with a tablet app called Tonic, which aims to make the process less error-prone and more engaging for patients. The app uses interactive features and educational tools to reduce literacy barriers and provide accurate data. This shift towards electronic data capture is part of a larger trend in the medical community, with patient engagement becoming a key focus, particularly with the Affordable Care Act tying hospital reimbursement to patient-reported outcomes.","Topic 1:  | Keywords: doctors, medical, google, glass, care, patient, said, gawande, figure1, use
+Topic 2:  | Keywords: said, patients, information, hospitals, nhs, records, says, dr, doctors, bactrack
+Topic 3:  | Keywords: patient, data, disease, used, care, using, like, computer, improve, surgery
+Topic 4:  | Keywords: patients, sheffield, nhs, data, university, medical, opt, scheme, hospitals, need
+Topic 5:  | Keywords: health, app, says, patients, treatment, healthcare, virtual, human, apple, lanier
+",1,"The medical field is undergoing a significant transformation, shifting from a sole reliance on individual doctors' expertise to a team-based approach. According to Dr. Gawande, with the explosion of medical knowledge, doctors can no longer know everything and must specialize in specific fields. This has led to patients being treated by multiple healthcare professionals, often up to 15 doctors, nurses, and therapists. To improve patient care, checklists have been introduced to ensure that medical teams don't miss critical steps, resulting in reduced death rates, eliminated infections, and lower costs. Additionally, technology is playing a vital role in enhancing healthcare, with apps like Figure1 allowing medical professionals to share images of medical conditions, and Google Glass being used by doctors to access patient information and consult with colleagues remotely. These innovations aim to improve patient care, reduce errors, and increase efficiency. Furthermore, the use of patient-generated health data and real-time risk assessments is becoming more prevalent, enabling doctors to focus on healthcare rather than paperwork. Overall, the future of medical care is moving towards a more collaborative, technology-driven approach, with the potential to save lives and improve patient outcomes.","The Tonic Health app uses colorful graphics, interactive features to ask questions .
+Doctors can get a real-time risk assessment on their tablets before seeing patients .
+Intake info should be integrated with electronic health records, doctor says . Atul Gawande: Medicine developed around the idea of the ""cowboy"" doctor .
+He says today's doctors don't know it all; they have to specialize and be part of a team .
+He says strong teams in medicine get the best results and provide care more cheaply .
+Gawande: Today's doctor should interact as if he were part of an auto racing pit crew . The Touch Surgery app was designed to help junior surgeons perfect skills .
+But it has been a hit with patients who make up quarter of its 180,000 users .
+Allows users to 'perform' each stage of operation and uses CGI animations . Scientists at University of Sheffield are developing cutting-edge software .
+Could map the progression of individual diseases and help tailor treatment .
+Leading heart doctor brands project 'a breakthrough for patients'
+Scientists say 'software-based laboratory' could save NHS time and money . Apple's HealthKit which acts as a repository for patient-generated data .
+Health information like blood pressure, weight or heart rate stored . New phone sharing application Figure1 allows medical professionals to share gruesome pictures of diseases and injuries.
+The creators say the app is designed to provide doctors with an extra information resource.
+Hundreds of images have been uploaded since the app was created two weeks ago.
+WARNING: This article includes some of those gruesome images. Doctors at Beth Israel Deaconess utilize Google Glass to access correct medical records of seriously ill patients faster .
+Part of trial with tech-giant Google to integrate the futuristic device into health care .
+Patient gave incorrect medical history in January - Google Glass contradicted this - saving his life . Small handheld breathalyser wirelessly connects to mobile phone .
+App allows owners to post results to their Facebook page to Twitter account .
+Firm shows users on a 'world drinking map' with their alcohol levels . Janet Blank, 65, was the first patient to choose the distraction method during surgery at Derriford Hospital in Plymouth .
+She had a knee replacement with just a spinal anaesthetic .
+She 'heard everything' including the drill and hammer and was 'fascinated'
+The benefits of avoiding sedation drugs include reducing sickness, drowsiness, and confusion . NHS England announces hiatus over fears patients are in the dark .
+Top clinical bodies have blasted the plans to share medical records .
+NHS says it wants to improve 'understanding' of the scheme .",0.3382,0.0522,0.1463,0.1789,0.732,0.0374,0.3664,0.1784,0.24,,,,,,,,,
+"The world's reliance on fossil fuels is a major contributor to global warming, with 85 percent of DONG Energy's production currently coming from these sources. However, the company aims to shift its focus to renewable energy, with a vision to make 85 percent of its production carbon-neutral within one generation, known as the 85/15 vision. To achieve this, DONG Energy plans to increase efficiency, use more biomass and wind energy, and implement combined heating plants that channel excess heat from power production to consumers for domestic heating. This approach is crucial as the current solutions, such as wind and solar power, have proven inadequate to reduce CO2 emissions quickly enough to forestall disaster, with wind energy producing just 2.3% of global electricity and solar standing at 0.4%. The Intergovernmental Panel on Climate Change has warned that climate change will have severe ramifications for the global food supply, making it harder for crops to survive and leading to rising food prices. In light of these challenges, some experts are advocating for the inclusion of nuclear power in the nation's energy plan to reduce carbon emissions, citing its potential to help address global climate change, particularly in light of increasing energy demand in the developing world.","Topic 1:  | Keywords: energy, nuclear, global, emissions, climate, wind, reduce, solar, renewable, today
+Topic 2:  | Keywords: coal, power, states, nuclear, carbon, emissions, state, percent, plan, government
+Topic 3:  | Keywords: energy, new, wind, fossil, fuels, nuclear, world, plants, construction, dong
+Topic 4:  | Keywords: climate, energy, change, electricity, said, year, cent, bills, global, 2030
+Topic 5:  | Keywords: power, plants, nuclear, wind, gas, natural, carbon, time, emissions, world
+",1,"The world is facing a significant challenge in reducing greenhouse gas emissions, with energy production being the largest contributor. While some believe that switching to renewable energy sources like solar and wind can solve the problem, others argue that it's a risky bet to rely solely on these sources to meet global energy demands. Nuclear energy has been proposed as a viable alternative, with some arguing that it could be a common ground for both left and right to address climate change. However, others are concerned about the safety and environmental risks associated with nuclear energy, including the reprocessing of waste and the potential for nuclear weapons development. Researchers at Stanford University have found that a combination of renewable energy sources, including wind, solar, and hydroelectric power, could meet the world's energy needs, especially if paired with energy storage and efficiency measures. The United Nations has warned that a rapid shift to renewable energy is needed to avoid catastrophic global warming, and many experts agree that a combination of renewable energy and advanced nuclear technology could be the key to reducing CO2 emissions and mitigating climate change. Ultimately, a comprehensive approach that includes increased efficiency, biomass, and wind energy, as well as a serious commitment to renewable energy and advanced nuclear technology, is necessary to address the climate crisis and create a sustainable energy future.","Self-described liberal who's active in progressive politics supports nuclear power .
+Pritzker: Policymakers should make nuclear a robust part of U.S. energy plan .
+Both sides desperately need to open up more actual conversations . Every dollar spent on nuclear power is one less spent on renewable energy, says Mark Jacobson .
+He says nuclear power plants take a very long time to build .
+He says mining, transport, enriching of uranium and building plants require fossil fuels .
+Widespread nuclear plants raise risk of spreading nuclear weapons, he writes . DONG Energy aims to reduce its reliance on fossil fuels to produce energy .
+Heavily involved in wind energy, has built half of the world's offshore windmills .
+Opening world's largest wind farm in September, Horns Rev II has 91 windmills .
+Eldrup: ""Economic growth and climate mitigation concerns must be aligned"" Time running out to reverse climate change with clean-burning energy, author says .
+Film director Robert Stone says wind, solar energy can't create enough power .
+Stone: Environmentalists should break with tradition and embrace nuclear energy . The cost of energy to business and industry is set to double in the same period, causing a knock-on effect to other goods and services .
+Britain has already adopted the most stringent climate law in the world . Governments need to ditch fossil fuels, like coal and oil, says UN report .
+Emissions of greenhouse gases 'need to fall 70 per cent by 2050'
+The report warns that the drastic changes should be made within 15 years . Coming ""energy cliff"" could be worse than recession, says Westinghouse's Danny Roderick .
+U.S. estimates coal plants that produce 20% of the nation's energy supply will close by 2018 .
+Meanwhile electricity use will grow by nearly 30% by 2040, author says .
+Nuclear power is the best solution, without taking away our clean air, says Roderick . The Environmental Protection Agency proposal is one of the most significant ever in America and could transform the power industry .
+Lawmakers in coal-producing states like Wyoming, West Virginia and Kentucky have decried the proposal .
+Kentucky Republican Mitch McConnel called it a 'dagger to the heart of the middle class' Authors: There isn't time to choose nuclear power as a way to stop climate change .
+Wall Street rejects nuclear power plants for being costly and time consuming, say authors .
+Beyond Nuclear's Linda Gunter and Kevin Kamps say advanced nuclear technology is risky . Wind farms produce 90% of potential power output for only 17 hours a year .
+Families and businesses have paid billions  to subsidise building of turbines .
+Tories have pledged to end subsidies as Britain is set to meet EU targets .",0.3508,0.0632,0.1499,0.188,0.6742,0.0412,0.3386,0.1635,0.2205,,,,,,,,,
+"Donald Trump has been involved in several legal disputes in recent years. In 2013, New York Attorney General Eric Schneiderman filed a $40 million lawsuit against Trump, claiming that his 'Trump University' had 'falsely' promised to make students rich.  Trump responded by accusing Schneiderman of 'trying to extort me' and described him as a 'total sleazebag,' a 'lightweight' and 'dopey.' Trump also suggested that the President was behind the lawsuit, stating that Schneiderman had met with the President on Thursday evening and was sued on Saturday. Trump predicted that the lawsuit had the potential to be another scandal for the Obama administration.  In a separate case, Trump sued Trump Entertainment Resorts, seeking to force the company to remove his name from its two Atlantic City casinos, Trump Plaza and the Trump Taj Mahal, due to their disrepair and the potential for customer confusion. Trump claimed to have been disconnected from business in Atlantic City for several years and that the name is misleading.  In another case, a Brooklyn man, J. Taikwok Yung, was ordered to pay $32,000 damages for registering domain names related to Trump, including trumpmumbai.com, trumpindia.com, trumpbeijing.com, and trumpbudhabi.com, which were used for parody and commentary on Trump and his television shows.","Topic 1:  | Keywords: trump, mr, said, schneiderman, told, lawsuit, donald, university, year, casinos
+Topic 2:  | Keywords: company, casino, trump, million, said, union, city, atlantic, real, estate
+Topic 3:  | Keywords: trump, yung, court, filed, domain, names, consumers, pay, elite, damages
+Topic 4:  | Keywords: trump, said, donald, university, schneiderman, claims, 2011, attorney, failed, state
+Topic 5:  | Keywords: trump, schneiderman, lawsuit, 000, attorney, estate, new, york, general, students
+",1,"Donald Trump has taken legal action against Trump Entertainment Resorts, seeking to remove his name from the company's two Atlantic City casinos, Trump Plaza and Trump Taj Mahal. Trump claims that the company has allowed the casinos to fall into disrepair, tarnishing his personal brand and confusing customers. He alleges that the company has failed to operate and manage the casinos in accordance with the high standards of quality and luxury required under their licensing agreement. Trump's lawsuit, filed in state Superior Court in Atlantic County, seeks a court order directing the company to immediately cure the breach of the agreement or remove his name from the casinos and the company itself. This move comes as Trump Entertainment Resorts faces financial difficulties, with the company announcing plans to close Trump Plaza and potentially going out of business if the Taj Mahal also closes. Trump's decision to sue is an attempt to protect his brand, which he believes has become synonymous with quality, luxury, and success. The lawsuit is the latest development in Trump's efforts to distance himself from the company, which was formed after his casino empire emerged from bankruptcy. Trump's attorney has emphasized that he will not allow his name to be associated with subpar businesses, and this lawsuit is a testament to his commitment to maintaining the high standards of his brand.","Claims hotels and casinos have fallen into disrepair .
+Trump says he has not been connected to the companies in several years .
+Trump Entertainment Resorts CEO Robert Griffin declined to comment on the lawsuit . A Brooklyn man must pay Donald Trump $32,000 damages, a judge ruled Friday .
+J. Taikwok Yung parodied and critiqued Trump and his TV shows on four websites .
+Websites, launched in 2007, had domain names suggestive of new Trump ventures .
+Trump filed suit in 2013 seeking damages for ""federal cybersquatting"" Donald Trump files countersuit seeking $400,000 from J. Taikwok Yung of Brooklyn .
+Yung filed a complaint in 2011 seeking to keep four Trump-related domain names .
+Memorandum filed on Thursday calls Yung a ""brazen"" and ""unrepentant"" cybersquatter .
+Law prohibits registering well-known trademarks with intent to profit from rightful owners . Donald Trump received a lawsuit on Saturday from New York attorney general Eric Schneiderman .
+He thinks Obama is involved after the President and Schneiderman met just days ago .
+The lawsuit accuses 'Trump University' of encouraging students to pay for expensive, useless seminars .
+Trump hit back on Monday morning claiming the school had received a 98 percent approval rating from students .
+He thinks the legal dispute could become another scandal for Obama and called Schneiderman 'a political hack' Attorney General Eric Schneiderman has accused university of encouraging students to pay for expensive, useless seminars .
+Students paid as much as $35,000 to attend the university .
+Trump has claimed that the suit is politically motivated . Trump Entrepreneur Initiative - or Trump University - violated state law .
+Part of an ongoing lawsuit over whether Trump defrauded 5,000 students .
+They paid between $1,495 and $35,000 to learn his Real Estate techniques .
+The institution has ceased operations, closing its doors in 2010 . Civil case centers on luxury Trump Tower in Chicago .
+TV star and property developer in witness stand at court . Trumps says bad blood he has with Palm Beach County has led officials to make air traffic controllers redirect the traffic over his club .
+He claims the air traffic is damaging the historic home leading to cracks on the building and ruining the formerly 'tranquil ambiance'
+Mar-a-Lago was built in 1927 for cereal heiress Marjorie Merriweather Post .
+Trump purchased the state in 1985 and turned it into a exclusive club . Many students believed they would meet The Apprentice star .
+Attorney General Eric Schneiderman has accused university of encouraging students to pay for expensive, useless seminars .
+Trump has claimed that the suit is politically motivated . The group said the Taj could close on November 13 - making it the fifth Atlantic City casino this year to close its doors .
+Donald Trump owns a 9 per cent stake in the firm, but neither controls it nor has any involvement in it .
+He is suing company to remove his name from the properties, which he says do not meet agreed-upon standards of quality and luxury .",0.3529,0.0758,0.1541,0.1943,0.7,0.0395,0.4016,0.1842,0.2526,,,,,,,,,
+"Polls suggest the upcoming election will be too close to call, with the Tories and Labour neck and neck. American pollster Nate Silver predicts a hung parliament, with the Tories winning 283 seats and Labour 274, making it difficult for either party to secure a majority. According to Silver, even if the Tories join forces with the Lib Dems or Labour with the SNP, they would still be short of a majority, forcing them to seek support from smaller parties.","Topic 1:  | Keywords: ukip, mr, minister, farage, said, cent, party, conservative, coalition, going
+Topic 2:  | Keywords: party, ukip, lib, farage, dems, leader, clegg, mr, labour, cameron
+Topic 3:  | Keywords: labour, vote, seats, election, tories, ukip, general, miliband, said, cameron
+Topic 4:  | Keywords: labour, tories, including, seats, make, parties, pollsters, 000, voters, gains
+Topic 5:  | Keywords: cent, party, labour, said, tories, ahead, just, points, seats, ukip
+",2,"A recent Survation poll has revealed a significant surge in support for Nigel Farage's UK Independence Party (Ukip), with the party's nationwide support reaching an all-time high of 25%. This increase in popularity could potentially lead to Ukip winning over 100 seats in the next general election, making them a major force in British politics. The poll suggests that if the election were held now, Labour would win 253 seats, Conservatives 187, Ukip 128, and the Liberal Democrats 11. Professor John Curtice notes that for Ukip to translate their votes into Commons seats, they need to build local strength. The poll also indicates that a coalition government may be necessary, with a combination of parties required to form a majority. Notably, a Cameron-Farage coalition is the most popular combination among voters, although Nick Clegg has ruled out serving in a government with Nigel Farage. The Green Party has also gained momentum, overtaking the Liberal Democrats and Ukip in terms of party membership, and is demanding a place in TV leaders' debates. With local elections approaching, Ukip is confident of making significant gains, potentially winning up to 40 council seats and pushing the Liberal Democrats into fourth place in total votes cast. The rise of Ukip poses a significant challenge to the Conservative Party, which may be forced to consider a coalition with Ukip councillors in once-safe Tory areas.","David Cameron remains the most trusted political leader in the poll .
+But Nigel Farage is on track to win 128 seats at the General Election .
+The Tories could lose more than 100 seats allowing in Ed Miliband .
+Polls suggest the public want Cameron and Farage to run the country . Political commentator Iain Dale publishing prediction for every seat .
+Study suggest labour will get 300 seats and the Conservatives 279 .
+Both parties would need the support of two other parties for a majority .
+Lib Dem Nick Clegg rules out ever entering a coalition which included Ukip .
+Dismisses claim that Lib Dems will lose half of their seats as 'silly'
+Green party leader Natalie Bennett refuses to join any power-sharing deal .
+But poll in Scotland suggests Labour could face wipeout from SNP . Liberal Democrats would 'add heart to Tories or backbone to Labour'
+Clegg said he disagrees equally with both Cameron and Miliband .
+The Lib Dem leader said he would not sit in a cabinet with Ukip . Exit poll projects David Cameron's Conservatives winning 305 seats .
+Gordon Brown's Labour Party projected to win 255 seats, Lib Dems 61 .
+UK heading for ""hung parliament"" in which no single party has overall majority .
+Brown: ""My duty is to play my part in Britain having a strong, stable and principled government"" UKIP fighting 1,486 county council seats on May 2 to Lib Dems' 1,443 .
+Nigel Farage confident of pushing Nick Clegg into 4th in the popular vote .
+New AngusReid poll puts UKIP on 16% with Lib Dems on 8% .
+Ed Miliband must live up to One Nation slogan with wins in the south .
+Tories braced for heavy losses, wiping out huge gains made against Gordon Brown when seats were last contested in 2009 . Ipsos MORI poll puts the Tories on 34% ahead of Labour on 33% .
+Pollsters last had David Cameron's party in the lead in December 2011 .
+UKIP polling 15% with more than twice the support of the Lib Dems on 7% . Fears among senior civil servants that general election could produce a dead heat between main parties .
+Pollsters say Conservatives and Labour could end with about 284 seats each .
+SNP are on course to steal at least a dozen Labour seats in Scotland .
+A small number of Tory MPs have called for local pacts with Ukip . Lord Tebbit said the Conservatives face a drubbing when voters go to the polls in Thursday's local elections .
+Fears 'substantial' number of Tory supporters will switch to UKIP which could win up to 100 seats .
+David Cameron signals an end to attacks on UKIP insisting: 'I'm not calling anybody anything'
+William Hague says UKIP have 'clown-like aspects' but insists voters' choice is between Labour and Conservatives . Tories say Labour must gain 1,000 seats to prove they are on the up .
+But Labour claims winning just 200 extra seats would be 'a good result'
+Tories admit elections on May 2 will be 'tough' but say Miliband faces bigger test to show he can win outside his northern comfort zone .
+Lib Dems hope to regain Somerset and Cornwall in head-to-head battle with Tories which risk splitting the coalition .
+UKIP leader Nigel Farage launches Common Sense tour to woo voters . More than 2,400 seats up for grabs in 34 county and unitary councils in England and Wales .
+Conservatives braced to lose hundreds of seats with the UK Independence Party predicting big wins .
+Nick Clegg suggests the Lib Dems could be pushed into fourth in the popular vote .
+Ed Miliband under pressure to make gains in the south to prove he is on course to become PM .",0.3634,0.0786,0.1473,0.1964,0.8163,0.0309,0.4783,0.2171,0.2986,,,,,,,,,
+"Russian President Vladimir Putin stated that Russia and the United States have common interests and need to work together on a shared agenda. Putin appeared to soften his anti-American rhetoric, citing a desire for a more democratic and balanced world economy, and an end to fighting in eastern Ukraine. He also emphasized the need for respect and equality in relations between Russia and the West, but did not retract his criticism of US aspirations for global domination.","Topic 1:  | Keywords: world, putin, union, american, soviet, leaders, united, people, states, crimean
+Topic 2:  | Keywords: russia, putin, ukraine, president, sanctions, united, west, states, obama, economy
+Topic 3:  | Keywords: russia, war, countries, ukraine, end, syria, country, state, russian, kremlin
+Topic 4:  | Keywords: russian, putin, said, russia, vladimir, moscow, president, officials, plans, west
+Topic 5:  | Keywords: putin, obama, want, mr, western, meeting, moscow, syria, club, valdai
+",2,"Russian President Vladimir Putin has delivered a defiant speech, accusing the West of attempting to undermine Russia's sovereignty and national pride, particularly in regards to the Ukraine crisis. He warned that Russia will not be intimidated and will defend its existence against foreign aggressors, while also denying any plans to invade or annex parts of Ukraine. Putin's speech was marked by a mix of belligerent and conciliatory tones, as he called for improved relations with the US and emphasized the need for Russia to be treated as an equal on the world stage. The Russian leader has been increasingly pushing his anti-Western views since his return to the Kremlin in 2012, and his latest address has sparked concerns of a new Cold War. The US and European countries have imposed sanctions on Russia over its actions in Ukraine, which have taken a toll on the Russian economy. Despite this, Putin remains popular in Russia, but the West hopes that the economic pressure will eventually force him to change course. The international community is watching Putin's next moves closely, particularly in regards to Ukraine, where he has claimed to have peaceful intentions. However, his actions will be closely scrutinized, and any attempts to destabilize the region will be met with strong opposition from the global community. As the situation continues to unfold, it remains to be seen whether Putin's rhetoric will translate into action, and how the US and other countries will respond to his provocations.","Russian Premier brands America 'uncooperative'
+Claims 'sometimes the U.S. seems like it dosn't want allies' Russia's Vladimir Putin says he wants to see the ""successful development"" of the relationship .
+He says U.S.-Russia relations should be based on mutual respect and understanding .
+Ukraine crisis has heightened tensions between Russia and the United States . Russian President Vladimir Putin accused the United States Friday of trying to 'remake the whole world' based on its own interests and imposing a 'unilateral diktat' on the rest of the world in a speech Friday .
+Putin:'so-called Cold War victors want to remake the whole world'
+Putin faulted the U.S.'s actions in conflicts including, Syria, Iraq, and Libya and said that Washington's policies do not strengthen peace and democracy . Relationship between the two presidents .
+and countries are at a low ebb .
+Disagreements over conflicts in Ukraine and Syria .
+Putin demands that Russia must be treated as a world power . Putin's annual press conference spikes tensions .
+Russian leader doubles down despite economic crunch .
+Obama under pressure at home to take harder line . A defiant Putin accused opponents of trying to erect a new Iron Curtain .
+Russian prime minister Dmitri Medvedev appeared to be having a nap .
+Putin justified his country's actions in Crimea and Ukraine .
+Vowed not to change course despite the threat of isolation .
+Putin also vowed to tackle economic problems gripping Russia . Alexander J. Motyl: Putin describes both an aggrieved and aggressive Russia .
+Motyl: He rewrites history, portraying Russia as a victim of the West and Communists .
+Motyl: Putin says Russia has the right to be a bully, dismisses its previous abuses .
+Motyl: West must hold him to his statements that he wants peace with Ukraine . Proposed alliance between Russia and other nations could be 'one of the poles of the modern world'
+Unified market rules to be introduced between Russia, Belarus and Kazakhstan next year .
+Putin seeking 'higher integration with the Eurasian Union' Newt Gingrich: U.S. politicians reacted with surprise to the views of Vladimir Putin .
+He says Putin is understandable as a former KGB agent and Russian nationalist .
+Politicians in both parties have mistakenly seen Putin as someone whom they can trust, he says .
+Gingrich: Putin is a strong authoritarian leader, maybe the strongest Russian boss since Stalin . Mark Katz: Obama and Putin said they'd cooperate but didn't say how they would .
+He says Obama appeared to want to befriend Putin at G-20, but Putin was stiff and reserved .
+He says if U.S. won't accommodate Russia, Russia won't accommodate U.S.
+Katz: Russia thinks U.S. mistaken on Syria and regime's ouster will bring worse carnage .",0.4108,0.0801,0.1626,0.2179,0.7994,0.0323,0.396,0.2469,0.3041,,,,,,,,,
+"Doctors at University College London Hospitals NHS Foundation Trust are using a new procedure called endobronchial ultrasound (EBUS) to diagnose lung cancer in just 30 minutes, cutting diagnosis time from days to weeks. The EBUS procedure involves inserting a flexible tube down the throat to scan the lungs and take a tissue sample, allowing doctors to accurately diagnose the type and severity of cancer. As a result, patients who undergo EBUS survive for longer, with an average survival time of 503 days compared to 312 days for those diagnosed through traditional methods.","Topic 1:  | Keywords: cancer, patients, cent, days, time, waited, treatment, gp, referral, weeks
+Topic 2:  | Keywords: patients, said, cancer, early, diagnosed, gps, late, treatment, nhs, college
+Topic 3:  | Keywords: cancer, said, uk, patients, lung, research, years, diagnosis, year, cent
+Topic 4:  | Keywords: cancer, lung, patients, people, weeks, longer, cent, symptoms, wait, disease
+Topic 5:  | Keywords: patients, cancer, wait, gp, experts, long, waiting, given, month, years
+",3,"A recent study published in the BMJ journal Thorax has found that general practitioners (GPs) in the UK often confuse the signs of lung cancer with other conditions, such as a smoker's cough, leading to delayed diagnosis and poor survival rates. The research revealed that 30% of lung cancer patients die within three months of diagnosis, with many seeing their GPs multiple times before being diagnosed. This is partly due to GPs' limited experience with lung cancer, with most only seeing one new case per year. As a result, the UK has one of the lowest lung cancer survival rates in Europe, with only 9% of patients living for more than five years after diagnosis. In response, Cancer Research UK and the NHS are launching initiatives to improve early diagnosis, including a £250 million investment in hospitals and GP-led organizations to reduce waiting times. Additionally, a new trial is being conducted to test a personalized treatment plan for lung cancer patients, which could potentially extend survival rates from four months to several years. The NHS is also introducing pilot schemes to allow patients to self-refer for cancer tests, aiming to catch tumors early and save an estimated 8,000 lives per year. Experts emphasize the need for increased investment in general practice and early diagnosis to improve cancer survival rates in the UK.","The disease is only discovered after death in one in 20 cases .
+More than 35,000 people die of lung cancer in Britain each year .
+As many sufferers smoke, symptoms may be mistaken for smoker’s cough . Be Clear on Cancer campaign ran across the UK for six weeks this summer .
+Part of government drive to improve early cancer diagnosis and save lives .
+Led to around 700 extra patients being diagnosed with lung cancer .
+A further 300 patients received surgery giving them best chance of survival . NHS say no one should wait longer than six weeks for diagnostic test .
+But latest figures show in April 17,000 patients waited longer than .
+Highest for six years, suggesting attempts to tackle problem has stalled . Lung cancer is most likely to be spotted late – with fewer than 1 in 4 cases caught early .
+46% of cancers in England are diagnosed at an advanced stage . World's first tumour profiler will identify .
+all known types of cancer while the patient waits .
+Will also gauge the correct drug to prescribe .
+Hoped to be used in across the NHS within three years . Waiting times for non-emergency tests and surgeries at worst since 2008 .
+12.5% of those patients  waited 18 weeks or more for treatment in November .
+83.5% of 'urgent' cancer patients treated within 62 days; the target is 85% .
+Comes after 13 hospitals declared major incidents over high A&E numbers .
+Health think-tank The King's Fund has warned the situation is 'now critical' Daily Mail survey shows one in three cannot get a same-day appointment .
+One in five fail to get a consultation within seven days .
+Royal College of GPs say patient safety could be compromised .
+Experts say GPs are 'struggling' in the face of an ageing population .
+Patient group says urgent action needed to prevent extra pressure on A&E .
+New guidelines will urge GPs to offer phone consultations .
+Survey asked 11,019 adults how long they waited when they last saw a GP . Patients to be given individual 'lists' of drugs depending on their tumour .
+Cancer Research UK say plans will extend average survival rates .
+Initial trial will involve 300 patients with lung cancer from 18 hospitals .
+Researchers will start by assessing the genetic make-up of each tumour .
+If successful patients with breast, prostate and bowel cancer could benefit from the 'bespoke drugs service' within the next two years .
+Back to Mail Online home .
+Back to the page you came from . Britain has one of the worst cancer survival rates in Europe .
+Many patients who notice symptoms are waiting a month before seeing GP .
+Those with cancers affecting the throat wait longest before seeking help .
+Bladder cancer and kidney cancer patients wait the least amount of time and see their doctor within days of noticing signs of disease .
+Experts warn not seeing a GP immediately can mean the difference between life and death . More than 60 hospitals to run pilot scheme to improve cancer survival rate .
+NHS  said increasing number of tumours caught early will save many lives .
+David Cameron insists Britain ‘must never rest’ in fight to beat cancer .
+The Cancer Drugs Fund is unethical and should be scrapped, the National Health Action Party claims. Co-leader Dr Clive Peedell said extra money for cancer drugs ‘undermines the fundamental NHS principle that all patients should be treated equally’.",0.3959,0.1069,0.1523,0.2184,0.8359,0.0292,0.5267,0.215,0.3053,,,,,,,,,
+"The Obama administration's Clean Power Plan appears to be biased against nuclear energy, despite it being the largest source of carbon-free energy in the US. The Environmental Protection Agency's (EPA) modeling assumes the retirement of 96 of the country's 99 operating nuclear plants by 2050, which would increase emissions rather than reduce them. This bias is evident in the EPA's energy policy plan, which favors other forms of carbon-free energy over nuclear power.","Topic 1:  | Keywords: coal, states, democrats, state, senate, obama, said, electricity, kentucky, epa
+Topic 2:  | Keywords: energy, coal, obama, emissions, power, carbon, reduce, clean, cap, trade
+Topic 3:  | Keywords: nuclear, new, power, plants, change, climate, energy, natural, gas, obama
+Topic 4:  | Keywords: nuclear, energy, power, world, said, wind, economy, hansen, solar, climate
+Topic 5:  | Keywords: said, obama, environmental, carbon, states, president, global, new, united, power
+",3,"The US has unveiled a plan to reduce carbon emissions from power plants by 30% by 2030, with the Environmental Protection Agency (EPA) introducing new rules to limit pollution from existing coal-fired power plants. The move is part of President Barack Obama's aggressive new climate change strategy, which aims to transition the country to cleaner energy sources and reduce its reliance on fossil fuels. The plan has been met with mixed reactions, with some environmental groups opposing the use of nuclear power as a solution to climate change, citing the risks and environmental impacts associated with it. However, some scientists believe that embracing nuclear power is necessary to reverse the looming threat of climate change, which is blamed on fossil fuels. The EPA's plan is expected to lead to the closure of some of the dirtiest power plants, with older coal-fired plants likely to be shuttered as the nation shifts towards cleaner alternatives such as wind and solar energy. The proposed rules are being billed as the most aggressive effort to combat pollution and climate change in decades, and are seen as a key part of Obama's legacy on the issue. While the plan has been criticized by some as being too costly and potentially leading to job losses, Obama has argued that the benefits of reduced carbon emissions will far outweigh the costs of implementing new rules.","Every dollar spent on nuclear power is one less spent on renewable energy, says Mark Jacobson .
+He says nuclear power plants take a very long time to build .
+He says mining, transport, enriching of uranium and building plants require fossil fuels .
+Widespread nuclear plants raise risk of spreading nuclear weapons, he writes . The Environmental Protection Agency proposal is one of the most significant ever in America and could transform the power industry .
+Lawmakers in coal-producing states like Wyoming, West Virginia and Kentucky have decried the proposal .
+Kentucky Republican Mitch McConnel called it a 'dagger to the heart of the middle class' Top enviro-scientists call on world leaders to embrace nuclear power .
+Only nukes can make enough clean power to slow climate change, they say .
+Nuclear energy is too expensive and risky, says Natural Resources Defense Council .
+Scientist: Al Gore supports safer, better nuclear power, ""but he won't come out and say that"" Senate Environment and Public Works Committee debates act to cut greenhouse gases .
+President unveils Smart Grid Investment Grant awards to modernize energy grid .
+$3.4 billion in grants seeks ""smarter, stronger, more efficient and reliable electric system""
+Climate change push being made amid broad public support for slowing global warming . President Obama says critics always wrong with dire predictions .
+Administration officials say it will build jobs, benefit the economy .
+The regulations will prevent up to 6,600 premature deaths, the EPA says .
+Plan will cost up to $8.8 billion annually but bring benefits worth $55-$93 billion, EPA says . Federal government to reduce greenhouse gas emissions 28 percent .
+Government has responsibility ""to reduce our energy use,"" Obama says .
+White House says reductions will amount to $8 billion to $11 billion in avoided energy costs . Obama announces new proposal to dramatically reduce carbon emissions from power plants .
+It's a significant plan that will help to shape Obama's legacy .
+Democrats facing tough election campaigns in red states have come out in opposition . Coming ""energy cliff"" could be worse than recession, says Westinghouse's Danny Roderick .
+U.S. estimates coal plants that produce 20% of the nation's energy supply will close by 2018 .
+Meanwhile electricity use will grow by nearly 30% by 2040, author says .
+Nuclear power is the best solution, without taking away our clean air, says Roderick . Obama outlines second-term environmental priorities in address on climate change .
+He directs EPA to establish carbon pollution standards for plants .
+Texas-to-Canada Keystone pipeline in final stages of government review .
+March poll: 47% think the government is doing too little to protect the environment . NEW: ""Overwhelming"" scientific evidence shows greenhouse gas threat is real, EPA says .
+EPA announcement results from Supreme Court ruling .
+Right after announcement, EPA head to leave for Copenhagen climate conference .
+White House says announcement doesn't mean immediate regulations .",0.3642,0.077,0.1394,0.1935,0.7804,0.0338,0.4032,0.1742,0.2433,,,,,,,,,
+"Republican presidential candidate Ted Cruz said he believes states have the right to put decriminalization laws on the books for marijuana, even if they conflict with federal law. Cruz, who is personally against marijuana legalization, stated that if he becomes president, he would not direct his attorney general to enforce federal marijuana laws in states that have legalized the drug. This stance contrasts with at least three of his GOP competitors, who have said they would enforce federal law in states that have legalized marijuana.","Topic 1:  | Keywords: legalization, said, use, marijuana, voters, young, people, drug, pot, political
+Topic 2:  | Keywords: marijuana, states, use, state, colorado, washington, recreational, laws, federal, president
+Topic 3:  | Keywords: marijuana, smoke, obama, pot, said, president, tancredo, high, legalization, smoking
+Topic 4:  | Keywords: federal, said, amendment, ballot, state, government, marijuana, law, criminal, states
+Topic 5:  | Keywords: marijuana, federal, law, justice, legal, department, preventing, florida, drug, use
+",2,"The US has witnessed a significant shift in its stance on marijuana, with 21 states and the District of Columbia allowing medical use and two states, Colorado and Washington, legalizing recreational use. President Obama has indicated that the federal government will not challenge these states, stating that prosecuting recreational marijuana users in states where it is legal will not be a top priority. This ""hands-off"" approach is similar to the one taken towards medicinal marijuana users in states where it is legal. The move has been seen as a step towards ending the ban on recreational use, with other states, including Alaska and Oregon, considering similar legislation. The Obama administration's decision not to sue Colorado and Washington for allowing recreational marijuana use has been welcomed by supporters of legalization and could pave the way for more states to follow suit. In fact, several states, including Arizona, California, and Nevada, are expected to vote on recreational marijuana initiatives in 2016. The shift in policy has sparked debate, with some touting the potential tax revenues from legal marijuana, while others express concerns about the impact on children. Nevertheless, the trend towards legalization appears to be gaining momentum, with many seeing it as a major step towards ending marijuana prohibition and promoting a more regulated and taxed industry.","'If I tell you I haven't you won't believe me,' says Republican rising star .
+Comments came as bills introduced in Florida to allow for medical use .
+The public will vote on amendment to state's constitution in November . The prosecution of cannabis users won't be a 'top priority', he told Barbara Walters .
+Both Colorado and Washington voted on Nov. 7 to legalize the recreational use and sale .
+of pot in defiance of federal law .
+The president suggests he will take a similar approach to that already adopted towards medicinal marijuana users in 18 states where it's legal . Critical battleground state of Florida, and others, have pot legalization on fall ballots .
+Advocates say marijuana legalization measures could help with youth voter turnout .
+Opponents accuse legalization advocates of using the issue to influence elections .
+Florida's medical marijuana vote this fall could prove a watershed moment . Washington, D.C. voters approved a measure to legalize small amounts of marijuana for recreational use .
+Marijuana is still a restricted substance, according to the federal government, which is based in Washington, D.C. Kevin Sabet:  Pot still illegal from a federal perspective, despite laws in some states .
+He says Obama adminstration has been clear on this: Pot carries serious health dangers .
+He says legalization doesn't bring tax windfall states imagine; Big Tobacco eager to market pot .
+Sabet: We must fix worst part of current laws, like penalties, without upping addiction rates . Washington state officials cheer the ""good news""
+Holder won't try to block pot legalization laws in Washington, Colorado .
+The two states passed measures legalizing personal marijuana use last year .
+Federal laws still make possession, production and sale of marijuana illegal . Colorado and Washington legalized recreational use of pot but it's illegal under federal law .
+Mark Osler: Two ideologies clash over whether U.S. should override new state laws .
+Osler: Federalists say state laws must rule; moralists say we need national drug laws .
+U.S. must honor states, he says; federalism is in Constitution, pot opposition is not . Citizens' group submits more than 45,000 signatures to Alaska election officials .
+It needs 30,000 verified signatures to qualify for the August state ballot .
+The proposal is similar to one passed in Colorado .
+It allows limited amounts of marijuana for adults ages 21 or older . Former GOP congressman Tom Tancredo had promised to smoke marijuana if the drug was legalized in his home state of Colorado .
+He's now reneging on the public deal as his wife is 'not happy' Last December, President Barack Obama said it does not make sense for the federal government to go after recreational drug users in Colorado and Washington State .",0.3795,0.0906,0.1536,0.2079,0.8,0.0323,0.4274,0.2181,0.2888,,,,,,,,,
+Rohit Sharma ODI,"Topic 1:  | Keywords: india, australia, kohli, day, match, test, cricket, virat, series, melbourne
+Topic 2:  | Keywords: balls, tendulkar, overs, short, day, second, ball, 200, dhawan, shikhar
+Topic 3:  | Keywords: captain, rahane, kohli, australia, middle, dhoni, england, team, runs, wicket
+Topic 4:  | Keywords: sharma, india, balls, rohit, ishant, innings, kohli, england, century, won
+Topic 5:  | Keywords: india, overs, balls, score, runs, 50, match, wicket, innings, wickets
+",1,"This summary highlights key performances and events in Indian cricket across various series and formats:
+
+* **Australia Tour:** India's sole warm-up match ended in a draw, featuring half-centuries from Virat Kohli and Murali Vijay. In the Test series, Australia clinched a 2-0 victory after drawing in Melbourne, where MS Dhoni and Ravichandran Ashwin successfully batted out the final day, and Ajinkya Rahane scored 147. In Sydney, Kohli became the first player to score centuries in his first three Test innings as captain, while Lokesh Rahul recorded his maiden Test century.
+* **Squad Changes:** Murali Vijay replaced Rohit Sharma for the remainder of the England series after Rohit suffered a finger injury. 
+* **World Cup & Highlights:** India kicked off its World Cup defense with a 76-run victory over Pakistan in Adelaide. Other highlights include MS Dhoni's tactical captaincy in a notable Test win at Lord's and a historic, record-fastest ODI century and run chase following Sachin Tendulkar's retirement.","Rohit Sharma is the first player to score two ODI double centuries .
+His 264 at Eden Gardens, Kolkata, came off just 173 balls .
+The innings overtakes Virender Sehwag's 219 against West Indies .
+India set Sri Lanka 405 for victory at 8.10 an over to win their fourth ODI .
+Sharma's score alone beat the 251 Sri Lanka managed before being all out . India beat England in the first one-day international at Cardiff .
+Rohit Sharma hurt his finger while fielding in the 133-run victory .
+Sharma will be replaced by Murali Vijay . Rohit Sharma hit 264 for India against Sri Lanka in their ODI clash .
+Sharma claimed he could have batted for another 50 overs afterwards .
+The 27-year-old has been out for almost three months with various injuries .
+Sharma also became the first player to score two career double centuries in a 50-over match . India scored 375 in their tour match against a Cricket Australia XI .
+Virat Kohli scores 66 and Murali Vijay adds 60 in strong batting display .
+Cricket Australia ended match on 83 for five in their second innings .
+First Test against Australia at Adelaide Oval begins on Tuesday .
+Australia trained in Adelaide for first time since Phillip Hughes funeral . Australia 530 and 318 for 9 draw with India 465 and 174 for 6 at the MCG .
+Steven Smith declared at lunch setting India an improbable target of 384 .
+The hosts take 2-0 Border-Gavaskar Trophy with one Test to play .
+Ryan Harris named man of the match after taking 4-26 and 2-30 .
+Ashton Agar added to Australia's squad for fourth Test . India beats Pakistan in World Cup cricket opener for both sides .
+India is the reigning champion after 2011 triumph on home soil .
+Virat Kohli century inspires 76-run victory in Adelaide .
+Early victories for hosts Australia and New Zealand on opening weekend of tournament . Virat Kohli hit 169 and Ajinkya Rahane 147 to keep India in contention .
+The tourists ended day three 68 ruins behind Australia's total of 530 .
+The India pair put on a record fourth-wicket stand of 262 at the MCG .
+Rahane was eventually trapped lbw by Nathan Lyon .
+And Kohli was caught by Brad Haddin off bowling of Mitchell Johnson . Ishant burst on to the scene a tall teenager and troubled Ricky Ponting .
+However he got slower and became the butt of Indian jokes .
+Only Indian player (with MS Dhoni) to have played Test before in England .
+Fast bowler reluctantly bounced out England at Lord's to win Test for India . Virat Kohli is the first man to score three Test centuries in his first three innings as captain .
+India reached 342 for five after Australia declared on 572 on Wednesday .
+Kohli was undefeated on 140 at the close of play on day three in Sydney . India beat Australia in one-day international .
+Chase 360 to win - second highest in history .
+Virat Kohli hits century in just 52 balls -- an Indian record .
+Level series with Aussies at 1-1 .",0.3313,0.0988,0.1313,0.1872,0.823,0.0304,0.614,0.2652,0.3704,,,,,,,,,
+Rohit Sharma ODI,"Topic 1:  | Keywords: india, australia, kohli, day, match, test, cricket, virat, series, melbourne
+Topic 2:  | Keywords: balls, tendulkar, overs, short, day, second, ball, 200, dhawan, shikhar
+Topic 3:  | Keywords: captain, rahane, kohli, australia, middle, dhoni, england, team, runs, wicket
+Topic 4:  | Keywords: sharma, india, balls, rohit, ishant, innings, kohli, england, century, won
+Topic 5:  | Keywords: india, overs, balls, score, runs, 50, match, wicket, innings, wickets
+",1,"During India's tour of England, Rohit Sharma injured his finger in a 133-run victory in Cardiff, resulting in Murali Vijay replacing him for the ODI series. India also took a 4-0 series lead against Sri Lanka. 
+
+Ahead of the Test series in Australia, India drew their sole warm-up match against a Cricket Australia XI, highlighted by a 123-run partnership between stand-in captain Virat Kohli (66) and Vijay (60). In the third Test in Melbourne, Australia secured a 2-0 series win after a draw, despite a 262-run stand between Kohli and Ajinkya Rahane (147), and a final-day block by MS Dhoni and Ravichandran Ashwin. In the fourth Test in Sydney, Kohli scored an unbeaten 140 to become the first batsman to score three Test centuries in his first three innings as captain. Lokesh Rahul also hit his maiden century (110). 
+
+Additionally, MS Dhoni guided India to a memorable Test win at Lord's. Following Sachin Tendulkar's retirement, India chased a stunning ODI victory against Australia, featuring the fastest-ever ODI century by an Indian. Finally, India began its World Cup defense with a 76-run win over Pakistan in front of over 40,000 fans in Adelaide.","Rohit Sharma is the first player to score two ODI double centuries .
+His 264 at Eden Gardens, Kolkata, came off just 173 balls .
+The innings overtakes Virender Sehwag's 219 against West Indies .
+India set Sri Lanka 405 for victory at 8.10 an over to win their fourth ODI .
+Sharma's score alone beat the 251 Sri Lanka managed before being all out . India beat England in the first one-day international at Cardiff .
+Rohit Sharma hurt his finger while fielding in the 133-run victory .
+Sharma will be replaced by Murali Vijay . Rohit Sharma hit 264 for India against Sri Lanka in their ODI clash .
+Sharma claimed he could have batted for another 50 overs afterwards .
+The 27-year-old has been out for almost three months with various injuries .
+Sharma also became the first player to score two career double centuries in a 50-over match . India scored 375 in their tour match against a Cricket Australia XI .
+Virat Kohli scores 66 and Murali Vijay adds 60 in strong batting display .
+Cricket Australia ended match on 83 for five in their second innings .
+First Test against Australia at Adelaide Oval begins on Tuesday .
+Australia trained in Adelaide for first time since Phillip Hughes funeral . Australia 530 and 318 for 9 draw with India 465 and 174 for 6 at the MCG .
+Steven Smith declared at lunch setting India an improbable target of 384 .
+The hosts take 2-0 Border-Gavaskar Trophy with one Test to play .
+Ryan Harris named man of the match after taking 4-26 and 2-30 .
+Ashton Agar added to Australia's squad for fourth Test . India beats Pakistan in World Cup cricket opener for both sides .
+India is the reigning champion after 2011 triumph on home soil .
+Virat Kohli century inspires 76-run victory in Adelaide .
+Early victories for hosts Australia and New Zealand on opening weekend of tournament . Virat Kohli hit 169 and Ajinkya Rahane 147 to keep India in contention .
+The tourists ended day three 68 ruins behind Australia's total of 530 .
+The India pair put on a record fourth-wicket stand of 262 at the MCG .
+Rahane was eventually trapped lbw by Nathan Lyon .
+And Kohli was caught by Brad Haddin off bowling of Mitchell Johnson . Ishant burst on to the scene a tall teenager and troubled Ricky Ponting .
+However he got slower and became the butt of Indian jokes .
+Only Indian player (with MS Dhoni) to have played Test before in England .
+Fast bowler reluctantly bounced out England at Lord's to win Test for India . Virat Kohli is the first man to score three Test centuries in his first three innings as captain .
+India reached 342 for five after Australia declared on 572 on Wednesday .
+Kohli was undefeated on 140 at the close of play on day three in Sydney . India beat Australia in one-day international .
+Chase 360 to win - second highest in history .
+Virat Kohli hits century in just 52 balls -- an Indian record .
+Level series with Aussies at 1-1 .",0.3871,0.135,0.2132,0.2451,0.8462,0.0283,0.5984,0.2879,0.3887,,,,,,,,,
+Rohit Sharma ODI,"Topic 1:  | Keywords: india, australia, kohli, day, match, test, cricket, virat, series, melbourne
+Topic 2:  | Keywords: balls, tendulkar, overs, short, day, second, ball, 200, dhawan, shikhar
+Topic 3:  | Keywords: captain, rahane, kohli, australia, middle, dhoni, england, team, runs, wicket
+Topic 4:  | Keywords: sharma, india, balls, rohit, ishant, innings, kohli, england, century, won
+Topic 5:  | Keywords: india, overs, balls, score, runs, 50, match, wicket, innings, wickets
+",1,"During an ODI tour, India's Rohit Sharma injured his right middle finger in a 133-run victory over England, prompting Murali Vijay to replace him for the remaining matches. Ahead of their Test series in Australia, India drew their only warm-up match against a Cricket Australia XI, featuring a 123-run stand between Vijay (60) and stand-in captain Virat Kohli (66).
+
+In the third Test at Melbourne, Ajinkya Rahane (147) and Kohli shared a 262-run partnership. MS Dhoni and Ravichandran Ashwin later secured a draw on day five, which allowed Australia to win the series 2-0 with one match left. Following Dhoni's subsequent retirement from Test cricket, Kohli took over as full-time skipper for the fourth Test in Sydney. There, Kohli became the first man to hit three Test centuries in his first three captaincy innings, finishing day three unbeaten on 140. Lokesh Rahul also scored his maiden Test century (110) in the same innings.
+
+In other tournaments, India defeated Sri Lanka to take a 4-0 series lead. They also launched their World Cup title defense with an emphatic 76-run win over Pakistan in Adelaide. Finally, India's new generation of stars completed a stunning ODI run-chase victory against Australia, which included the fastest-ever century by an Indian batsman.","Rohit Sharma is the first player to score two ODI double centuries .
+His 264 at Eden Gardens, Kolkata, came off just 173 balls .
+The innings overtakes Virender Sehwag's 219 against West Indies .
+India set Sri Lanka 405 for victory at 8.10 an over to win their fourth ODI .
+Sharma's score alone beat the 251 Sri Lanka managed before being all out . India beat England in the first one-day international at Cardiff .
+Rohit Sharma hurt his finger while fielding in the 133-run victory .
+Sharma will be replaced by Murali Vijay . Rohit Sharma hit 264 for India against Sri Lanka in their ODI clash .
+Sharma claimed he could have batted for another 50 overs afterwards .
+The 27-year-old has been out for almost three months with various injuries .
+Sharma also became the first player to score two career double centuries in a 50-over match . India scored 375 in their tour match against a Cricket Australia XI .
+Virat Kohli scores 66 and Murali Vijay adds 60 in strong batting display .
+Cricket Australia ended match on 83 for five in their second innings .
+First Test against Australia at Adelaide Oval begins on Tuesday .
+Australia trained in Adelaide for first time since Phillip Hughes funeral . Australia 530 and 318 for 9 draw with India 465 and 174 for 6 at the MCG .
+Steven Smith declared at lunch setting India an improbable target of 384 .
+The hosts take 2-0 Border-Gavaskar Trophy with one Test to play .
+Ryan Harris named man of the match after taking 4-26 and 2-30 .
+Ashton Agar added to Australia's squad for fourth Test . India beats Pakistan in World Cup cricket opener for both sides .
+India is the reigning champion after 2011 triumph on home soil .
+Virat Kohli century inspires 76-run victory in Adelaide .
+Early victories for hosts Australia and New Zealand on opening weekend of tournament . Virat Kohli hit 169 and Ajinkya Rahane 147 to keep India in contention .
+The tourists ended day three 68 ruins behind Australia's total of 530 .
+The India pair put on a record fourth-wicket stand of 262 at the MCG .
+Rahane was eventually trapped lbw by Nathan Lyon .
+And Kohli was caught by Brad Haddin off bowling of Mitchell Johnson . Ishant burst on to the scene a tall teenager and troubled Ricky Ponting .
+However he got slower and became the butt of Indian jokes .
+Only Indian player (with MS Dhoni) to have played Test before in England .
+Fast bowler reluctantly bounced out England at Lord's to win Test for India . Virat Kohli is the first man to score three Test centuries in his first three innings as captain .
+India reached 342 for five after Australia declared on 572 on Wednesday .
+Kohli was undefeated on 140 at the close of play on day three in Sydney . India beat Australia in one-day international .
+Chase 360 to win - second highest in history .
+Virat Kohli hits century in just 52 balls -- an Indian record .
+Level series with Aussies at 1-1 .",0.4099,0.1159,0.1953,0.2404,0.8377,0.0291,0.5734,0.3106,0.4029,,,,,,,,,
+Rohit Sharma ODI,"Topic 1:  | Keywords: india, australia, kohli, day, match, test, cricket, virat, series, melbourne
+Topic 2:  | Keywords: balls, tendulkar, overs, short, day, second, ball, 200, dhawan, shikhar
+Topic 3:  | Keywords: captain, rahane, kohli, australia, middle, dhoni, england, team, runs, wicket
+Topic 4:  | Keywords: sharma, india, balls, rohit, ishant, innings, kohli, england, century, won
+Topic 5:  | Keywords: india, overs, balls, score, runs, 50, match, wicket, innings, wickets
+",1,"This summary highlights several key performances and events involving the Indian national cricket team across various formats and series.
+
+During their tour of Australia, stand-in captain Virat Kohli (66) and Murali Vijay (60) shared a 123-run partnership in a drawn warm-up match against a Cricket Australia XI. In the third Test in Melbourne, Kohli and Ajinkya Rahane (147) scored 262 runs together, while MS Dhoni and Ravichandran Ashwin held on to draw the match, securing a 2-0 series win for Australia. In the fourth Test in Sydney, Kohli remained undefeated on 140, becoming the first player to score three centuries in his first three Test innings as captain, while Lokesh Rahul scored his maiden Test century (110). 
+
+In other campaigns, India opened their World Cup title defense with a 76-run Pool B victory over Pakistan in Adelaide. During a tour of England, Rohit Sharma injured his middle finger in India's 133-run ODI win in Cardiff and was replaced by Vijay. In the England Test series, captain Dhoni's innovative short-ball tactics with Ishant Sharma at Lord's led India to victory. Finally, India took a 4-0 series lead against Sri Lanka, despite mid-innings fightbacks from Angelo Mathews (75) and Lahiru Thirimanne (59).","Rohit Sharma is the first player to score two ODI double centuries .
+His 264 at Eden Gardens, Kolkata, came off just 173 balls .
+The innings overtakes Virender Sehwag's 219 against West Indies .
+India set Sri Lanka 405 for victory at 8.10 an over to win their fourth ODI .
+Sharma's score alone beat the 251 Sri Lanka managed before being all out . India beat England in the first one-day international at Cardiff .
+Rohit Sharma hurt his finger while fielding in the 133-run victory .
+Sharma will be replaced by Murali Vijay . Rohit Sharma hit 264 for India against Sri Lanka in their ODI clash .
+Sharma claimed he could have batted for another 50 overs afterwards .
+The 27-year-old has been out for almost three months with various injuries .
+Sharma also became the first player to score two career double centuries in a 50-over match . India scored 375 in their tour match against a Cricket Australia XI .
+Virat Kohli scores 66 and Murali Vijay adds 60 in strong batting display .
+Cricket Australia ended match on 83 for five in their second innings .
+First Test against Australia at Adelaide Oval begins on Tuesday .
+Australia trained in Adelaide for first time since Phillip Hughes funeral . Australia 530 and 318 for 9 draw with India 465 and 174 for 6 at the MCG .
+Steven Smith declared at lunch setting India an improbable target of 384 .
+The hosts take 2-0 Border-Gavaskar Trophy with one Test to play .
+Ryan Harris named man of the match after taking 4-26 and 2-30 .
+Ashton Agar added to Australia's squad for fourth Test . India beats Pakistan in World Cup cricket opener for both sides .
+India is the reigning champion after 2011 triumph on home soil .
+Virat Kohli century inspires 76-run victory in Adelaide .
+Early victories for hosts Australia and New Zealand on opening weekend of tournament . Virat Kohli hit 169 and Ajinkya Rahane 147 to keep India in contention .
+The tourists ended day three 68 ruins behind Australia's total of 530 .
+The India pair put on a record fourth-wicket stand of 262 at the MCG .
+Rahane was eventually trapped lbw by Nathan Lyon .
+And Kohli was caught by Brad Haddin off bowling of Mitchell Johnson . Ishant burst on to the scene a tall teenager and troubled Ricky Ponting .
+However he got slower and became the butt of Indian jokes .
+Only Indian player (with MS Dhoni) to have played Test before in England .
+Fast bowler reluctantly bounced out England at Lord's to win Test for India . Virat Kohli is the first man to score three Test centuries in his first three innings as captain .
+India reached 342 for five after Australia declared on 572 on Wednesday .
+Kohli was undefeated on 140 at the close of play on day three in Sydney . India beat Australia in one-day international .
+Chase 360 to win - second highest in history .
+Virat Kohli hits century in just 52 balls -- an Indian record .
+Level series with Aussies at 1-1 .",0.3894,0.1367,0.1613,0.2291,0.8394,0.0289,0.5683,0.2992,0.3921,,,,,,,,,
+Rohit Sharma ODI,"Topic 1:  | Keywords: india, australia, kohli, day, match, test, cricket, virat, series, melbourne
+Topic 2:  | Keywords: balls, tendulkar, overs, short, day, second, ball, 200, dhawan, shikhar
+Topic 3:  | Keywords: captain, rahane, kohli, australia, middle, dhoni, england, team, runs, wicket
+Topic 4:  | Keywords: sharma, india, balls, rohit, ishant, innings, kohli, england, century, won
+Topic 5:  | Keywords: india, overs, balls, score, runs, 50, match, wicket, innings, wickets
+",1,"During India's cricket campaigns, several key events unfolded across different series. In the ODI matches against England, Rohit Sharma injured his right middle finger during a 133-run victory in Cardiff, resulting in Murali Vijay replacing him for the remainder of the series. 
+
+Ahead of the first Test against Australia, India played their sole warm-up match against a Cricket Australia XI, which ended in a draw; stand-in captain Virat Kohli scored 66 and Vijay added 60 in a 123-run partnership. In the third Test in Melbourne, Australia secured a 2-0 series win after the match was drawn. India's Mahendra Singh Dhoni and Ravichandran Ashwin survived the final hour to secure safety, following a massive 262-run partnership between Kohli and Ajinkya Rahane (147) earlier in the game. 
+
+In the fourth Test in Sydney, Kohli, playing as full-time captain after Dhoni's sudden resignation, became the first player to score three Test centuries in his first three innings as captain, ending day three undefeated on 140. Lokesh Rahul also scored his maiden Test century (110) during this match. 
+
+In other events, India successfully launched their World Cup defense with a 76-run victory over arch-rival Pakistan in front of over 40,000 fans in Adelaide. Additionally, a new generation of players completed a stunning ODI run chase against Australia, featuring the fastest-ever century by an Indian.","Rohit Sharma is the first player to score two ODI double centuries .
+His 264 at Eden Gardens, Kolkata, came off just 173 balls .
+The innings overtakes Virender Sehwag's 219 against West Indies .
+India set Sri Lanka 405 for victory at 8.10 an over to win their fourth ODI .
+Sharma's score alone beat the 251 Sri Lanka managed before being all out . India beat England in the first one-day international at Cardiff .
+Rohit Sharma hurt his finger while fielding in the 133-run victory .
+Sharma will be replaced by Murali Vijay . Rohit Sharma hit 264 for India against Sri Lanka in their ODI clash .
+Sharma claimed he could have batted for another 50 overs afterwards .
+The 27-year-old has been out for almost three months with various injuries .
+Sharma also became the first player to score two career double centuries in a 50-over match . India scored 375 in their tour match against a Cricket Australia XI .
+Virat Kohli scores 66 and Murali Vijay adds 60 in strong batting display .
+Cricket Australia ended match on 83 for five in their second innings .
+First Test against Australia at Adelaide Oval begins on Tuesday .
+Australia trained in Adelaide for first time since Phillip Hughes funeral . Australia 530 and 318 for 9 draw with India 465 and 174 for 6 at the MCG .
+Steven Smith declared at lunch setting India an improbable target of 384 .
+The hosts take 2-0 Border-Gavaskar Trophy with one Test to play .
+Ryan Harris named man of the match after taking 4-26 and 2-30 .
+Ashton Agar added to Australia's squad for fourth Test . India beats Pakistan in World Cup cricket opener for both sides .
+India is the reigning champion after 2011 triumph on home soil .
+Virat Kohli century inspires 76-run victory in Adelaide .
+Early victories for hosts Australia and New Zealand on opening weekend of tournament . Virat Kohli hit 169 and Ajinkya Rahane 147 to keep India in contention .
+The tourists ended day three 68 ruins behind Australia's total of 530 .
+The India pair put on a record fourth-wicket stand of 262 at the MCG .
+Rahane was eventually trapped lbw by Nathan Lyon .
+And Kohli was caught by Brad Haddin off bowling of Mitchell Johnson . Ishant burst on to the scene a tall teenager and troubled Ricky Ponting .
+However he got slower and became the butt of Indian jokes .
+Only Indian player (with MS Dhoni) to have played Test before in England .
+Fast bowler reluctantly bounced out England at Lord's to win Test for India . Virat Kohli is the first man to score three Test centuries in his first three innings as captain .
+India reached 342 for five after Australia declared on 572 on Wednesday .
+Kohli was undefeated on 140 at the close of play on day three in Sydney . India beat Australia in one-day international .
+Chase 360 to win - second highest in history .
+Virat Kohli hits century in just 52 balls -- an Indian record .
+Level series with Aussies at 1-1 .",0.4103,0.1488,0.2159,0.2583,0.8175,0.0308,0.5338,0.2992,0.3835,,,,,,,,,
+Rohit Sharma ODI,"Topic 1:  | Keywords: india, australia, kohli, day, match, test, cricket, virat, series, melbourne
+Topic 2:  | Keywords: balls, tendulkar, overs, short, day, second, ball, 200, dhawan, shikhar
+Topic 3:  | Keywords: captain, rahane, kohli, australia, middle, dhoni, england, team, runs, wicket
+Topic 4:  | Keywords: sharma, india, balls, rohit, ishant, innings, kohli, england, century, won
+Topic 5:  | Keywords: india, overs, balls, score, runs, 50, match, wicket, innings, wickets
+",1,"In their Test series against Australia, MS Dhoni and Ravichandran Ashwin secured a day-five draw in Melbourne, though Australia claimed a 2-0 series win. Earlier in the match, Ajinkya Rahane (147) and Virat Kohli shared a 262-run partnership. In the fourth Test in Sydney, Kohli became the first man to score three Test centuries in his first three innings as captain, finishing day three undefeated on 140 alongside Lokesh Rahul, who scored his maiden century (110). To prepare for the series, Kohli (66) and Murali Vijay (60) had drawn a warm-up match against a Cricket Australia XI. 
+
+In ODIs, Rohit Sharma injured his right middle finger during India's 133-run win over England in Cardiff, leading to Murali Vijay replacing him. In another series, India took a 4-0 lead despite a fightback from Angelo Mathews (75) and Lahiru Thiramine (59). Additionally, following Sachin Tendulkar's retirement, India’s next generation achieved a stunning ODI run chase against Australia, featuring the fastest century by an Indian.
+
+In major tournament play, India began their World Cup defense by defeating Pakistan by 76 runs at the Adelaide Oval before a crowd of over 40,000. Meanwhile, in Test cricket, MS Dhoni’s innovative field settings coaxed Ishant Sharma into bowling short, securing a memorable second Test victory at Lord’s.","Rohit Sharma is the first player to score two ODI double centuries .
+His 264 at Eden Gardens, Kolkata, came off just 173 balls .
+The innings overtakes Virender Sehwag's 219 against West Indies .
+India set Sri Lanka 405 for victory at 8.10 an over to win their fourth ODI .
+Sharma's score alone beat the 251 Sri Lanka managed before being all out . India beat England in the first one-day international at Cardiff .
+Rohit Sharma hurt his finger while fielding in the 133-run victory .
+Sharma will be replaced by Murali Vijay . Rohit Sharma hit 264 for India against Sri Lanka in their ODI clash .
+Sharma claimed he could have batted for another 50 overs afterwards .
+The 27-year-old has been out for almost three months with various injuries .
+Sharma also became the first player to score two career double centuries in a 50-over match . India scored 375 in their tour match against a Cricket Australia XI .
+Virat Kohli scores 66 and Murali Vijay adds 60 in strong batting display .
+Cricket Australia ended match on 83 for five in their second innings .
+First Test against Australia at Adelaide Oval begins on Tuesday .
+Australia trained in Adelaide for first time since Phillip Hughes funeral . Australia 530 and 318 for 9 draw with India 465 and 174 for 6 at the MCG .
+Steven Smith declared at lunch setting India an improbable target of 384 .
+The hosts take 2-0 Border-Gavaskar Trophy with one Test to play .
+Ryan Harris named man of the match after taking 4-26 and 2-30 .
+Ashton Agar added to Australia's squad for fourth Test . India beats Pakistan in World Cup cricket opener for both sides .
+India is the reigning champion after 2011 triumph on home soil .
+Virat Kohli century inspires 76-run victory in Adelaide .
+Early victories for hosts Australia and New Zealand on opening weekend of tournament . Virat Kohli hit 169 and Ajinkya Rahane 147 to keep India in contention .
+The tourists ended day three 68 ruins behind Australia's total of 530 .
+The India pair put on a record fourth-wicket stand of 262 at the MCG .
+Rahane was eventually trapped lbw by Nathan Lyon .
+And Kohli was caught by Brad Haddin off bowling of Mitchell Johnson . Ishant burst on to the scene a tall teenager and troubled Ricky Ponting .
+However he got slower and became the butt of Indian jokes .
+Only Indian player (with MS Dhoni) to have played Test before in England .
+Fast bowler reluctantly bounced out England at Lord's to win Test for India . Virat Kohli is the first man to score three Test centuries in his first three innings as captain .
+India reached 342 for five after Australia declared on 572 on Wednesday .
+Kohli was undefeated on 140 at the close of play on day three in Sydney . India beat Australia in one-day international .
+Chase 360 to win - second highest in history .
+Virat Kohli hits century in just 52 balls -- an Indian record .
+Level series with Aussies at 1-1 .",0.4027,0.1374,0.137,0.2257,0.8396,0.0289,0.5533,0.3144,0.401,,,,,,,,,
+us elections,"Topic 1:  | Keywords: election, votes, november, party, president, day, republican, electoral, candidate, just
+Topic 2:  | Keywords: election, said, turnout, votes, republicans, 2004, voter, presidential, electoral, voters
+Topic 3:  | Keywords: election, elections, vote, results, lopez, obrador, day, political, midterm, politics
+Topic 4:  | Keywords: voting, states, voters, going, percent, obama, democrats, work, ohio, cleveland
+Topic 5:  | Keywords: obama, vote, president, state, voters, house, party, democratic, gop, mexico
+",5,"Barack Obama’s 2012 re‑election effort was built on a sophisticated, ground‑level organization that mobilized volunteers to register voters and stand in long lines for early voting. Recent PurplePolls of swing‑state independents show the president edging a one‑point lead (45 % to 44 %), while likely‑voter polls place him at 47‑48 %. The analysis warns that some surveys—such as an Ohio poll that pushed Obama past 50 %—are likely over‑weighted with Democratic respondents, suggesting that final public‑opinion and exit polls may understate the Republican vote by a few points.
+
+Republicans are framing the 2012 midterms as a referendum on Obama’s signature health‑care law and are eager to recapture the House majority and the Senate. A special election in Florida’s 13th district, long held by GOP incumbents, could become a symbolic test, though history shows special‑election outcomes often fail to predict November’s results. In Iowa, the GOP primary will shape the party’s chances against Democrat Bruce Braley, while Democrats tout their refined voter‑identification and early‑voting outreach as a competitive edge.
+
+Campaign spending is concentrated in tight races across Ohio, Florida, Virginia, Nevada, Colorado, New Hampshire and Iowa. Obama’s team continues to hold Colorado, Virginia, Pennsylvania and Wisconsin, though Republicans still view Ohio as essential to any viable 2016 map. The discussion also touches on proposals to allocate electoral votes by congressional district—a system that would not take effect in Maryland until enough states adopt it—and on the constitutional contingency in which the House elects the president if no candidate reaches an electoral majority. Overall, the narrative underscores the uncertainty of turnout predictions, the partisan battle over the health‑care law, and the strategic importance of swing states in determining the election’s outcome.","Report: About 127 million votes cast, shattering 2004 record .
+Turnout percentage about 61 percent, compared with 1960's 67 percent .
+Early voting tracker: 31.7 million voted early in at least 30 early voting states .
+Another expert's estimate projects nearly 131 million Americans voted . David Frum: Tuesday's vote is subject to all manner of disputes between parties .
+He says U.S. voting system is locally controlled, gives too much power to politicians .
+Other democracies establish national standards and enforce them equally, he says .
+Frum: After dispute over 2000 election, reforms were promised but haven't materialized . Rosario Dawson: Today is National Voter Registration Day, making it easy to register .
+Dawson: Voters on November 5 will have many crucial races and initiatives to decide .
+So much is on the line, she says, we owe it to our communities to vote .
+Thousands of voter registration events are planned nationwide . Alex Castellanos says it takes some guesswork to predict outcome of such a close election .
+He says several factors make Mitt Romney more likely to win .
+Romney has made progress in reducing gender gap and may have an edge with independents .
+Castellanos: Obama hasn't cracked 50% barrier, and his 2008 win looks unlikely to repeat . Find out why a set of tax cuts is at the top of the congressional agenda .
+Chew over a report on a decline in healthy eating habits .
+Consider why some Americans are seeking employment opportunities overseas .
+Use the Daily Discussion to help students understand today's featured news stories . The special election for Florida's 13th district is Tuesday and the GOP predicts defeat .
+Republicans at CPAC had little to say to women, minority and young voters .
+Chris Christie is to focus on his anti-abortion message .
+Christie and Bobby Jindal have little to say to each other . The midterm elections are just seven months away .
+Obamacare numbers, primaries in a number of states will influence those elections .
+Summer Supreme Court ruling on Obamacare contraception mandate also closely watched .
+Fundraising figures and jobs numbers will also factor in midterms . As much as 30% of the vote could come from early balloting .
+Obama's next attorney general could be an LGBT trailblazer .
+Carly Fiorina thinking about a 2016 GOP presidential bid . Proposal would change winner-take-all system for electoral votes in 2008 race .
+Strategists: Formula based on congressional districts would help GOP win votes .
+Republicans say idea aims to attract presidential campaigns to California .
+Democrats accuse initiative's supporters of trying to grab their votes . Low turnout in congressional elections can bring surprises .
+Public distaste for Congress could mean fewer voters in November .
+CNN's Holland: Beware of aggregate polls .
+""All politics is local,"" as former House Speaker Tip O'Neill said . The likelihood that Obama and Romney each net 269 electoral votes is not so far-fetched .
+A CNN analysis finds eight scenarios that could yield a Electoral College tie .
+In the event of a tie, each state's House delegation casts a single vote for president .
+In 1825, the House awarded the presidency to John Quincy Adams . Paul Sracic: The selection of Cleveland to host the GOP convention makes a lot of sense .
+Ohio has been a key state in presidential elections, and every little bit helps, he says .
+Three counties -- Cuyahoga, Franklin, Hamilton -- will likely determine the next president . Authors: Some midterm elections are like tidal waves that remix the Washington scene .
+Democrats had their wave in 2006, Republicans in 2010, they say .
+But radical change in Washington from 2014 election may not happen, they say .
+Authors: Government shutdown isn't likely to change the outcome . Roland Martin says Election Day should be changed to the weekend .
+Weekday voting once made sense, but no longer, Martin says .
+Goal should be to make it easy for as many people to vote as possible, he says .
+Next president should work with Congress to make the switch, he says . Roland Martin says Election Day should be changed to the weekend .
+Weekday voting once made sense, but no longer, Martin says .
+Goal should be to make it easy for as many people to vote as possible, he says .
+Next president should work with Congress to make the switch, he says . Lopez Obrador also challenged the 2006 election results .
+Calderon was not declared president-elect until 2 months after the 2006 election .
+The presumed president-elect says it is time for the country to leave behind political rancor . The political parties will supervise, review and watch over the recount, IFE chief says .
+The official ballot count began Wednesday .
+Preliminary results give victory to PRI's Peña Nieto . NEW: Clinton wins in Ohio, Texas, CNN projects .
+NEW: McCain clinches GOP nomination; Huckabee drops out .
+NEW: Clinton wins Rhode Island; Obama wins Vermont . Republican David Jolly narrowly beat Democrat Alex Sink in a special election .
+Outside groups supporting Jolly poured more money into race than Democrats .
+Republicans feel they have found a winning issue on Obamacare . Nathaniel Persily: With election over, it's easy to forget voting snafus that plagued it .
+Obama alluded to needing to ""fix"" voting problems in his speech Tuesday .
+There's no national system for elections, so confusion abounds, Persily says .
+Persily: Heroic poll workers struggle with changing rules .",,,,,0.6004,0.0456,,,,0.5652,0.1931,0.2879,0.0839,0.0286,0.0427,0.2207,0.0754,0.1124
+us elections,"Topic 1:  | Keywords: election, votes, november, party, president, day, republican, electoral, candidate, just
+Topic 2:  | Keywords: election, said, turnout, votes, republicans, 2004, voter, presidential, electoral, voters
+Topic 3:  | Keywords: election, elections, vote, results, lopez, obrador, day, political, midterm, politics
+Topic 4:  | Keywords: voting, states, voters, going, percent, obama, democrats, work, ohio, cleveland
+Topic 5:  | Keywords: obama, vote, president, state, voters, house, party, democratic, gop, mexico
+",5,"Barack Obama’s 2012 re‑election effort was built on a sophisticated, ground‑level operation that pushed voter registration, early‑ballot turnout and a relentless get‑out‑the‑vote push, especially in swing states. Internal PurplePoll data showed the president edging independents in “purple” states by a single point (45 % to 44 %), while likely‑voter surveys placed him at 47‑48 %; the analysis warned that some polls, such as a Marist survey in Ohio, were heavily Democratic‑skewed and that final public‑opinion and exit polls might understate the Republican share.  
+
+The campaign’s advantage—four years of organization, deep resources and a cadre of social‑media strategists—was expected to offset a waning enthusiasm among its base, though observers cautioned that turnout predictions still rested on uncertain voter behavior. Meanwhile, Republicans were grappling with local setbacks, notably the special election in Florida’s 13th congressional district where Democrat Alex Sink’s potential win would break a decades‑long GOP hold and fuel debate over midterm strategy. The party also framed the 2012 midterms as a referendum on the Affordable Care Act and eyed the Iowa Republican primary as a bellwether for its chances against Democrat Bruce Braley.  
+
+On the national stage, Democrats touted a superior voter‑identification system that could mobilize early voters, while Republicans targeted tight contests in Ohio, Florida, Virginia, Nevada, Colorado, New Hampshire and Iowa. The Electoral College’s quirks—state‑by‑state allocation, the possibility of a House‑decided tie, and a separate Senate vote for the vice president—added strategic complexity, especially for GOP planners who viewed Ohio as essential for any viable 2016 map.  
+
+Finally, Senate Democrats faced the uphill task of defending seats in traditionally red states such as Alaska, Arkansas, Montana, New Hampshire and Louisiana, underscoring the broader challenge of maintaining a Democratic foothold amid a shifting ideological landscape.","Report: About 127 million votes cast, shattering 2004 record .
+Turnout percentage about 61 percent, compared with 1960's 67 percent .
+Early voting tracker: 31.7 million voted early in at least 30 early voting states .
+Another expert's estimate projects nearly 131 million Americans voted . David Frum: Tuesday's vote is subject to all manner of disputes between parties .
+He says U.S. voting system is locally controlled, gives too much power to politicians .
+Other democracies establish national standards and enforce them equally, he says .
+Frum: After dispute over 2000 election, reforms were promised but haven't materialized . Rosario Dawson: Today is National Voter Registration Day, making it easy to register .
+Dawson: Voters on November 5 will have many crucial races and initiatives to decide .
+So much is on the line, she says, we owe it to our communities to vote .
+Thousands of voter registration events are planned nationwide . Alex Castellanos says it takes some guesswork to predict outcome of such a close election .
+He says several factors make Mitt Romney more likely to win .
+Romney has made progress in reducing gender gap and may have an edge with independents .
+Castellanos: Obama hasn't cracked 50% barrier, and his 2008 win looks unlikely to repeat . Find out why a set of tax cuts is at the top of the congressional agenda .
+Chew over a report on a decline in healthy eating habits .
+Consider why some Americans are seeking employment opportunities overseas .
+Use the Daily Discussion to help students understand today's featured news stories . The special election for Florida's 13th district is Tuesday and the GOP predicts defeat .
+Republicans at CPAC had little to say to women, minority and young voters .
+Chris Christie is to focus on his anti-abortion message .
+Christie and Bobby Jindal have little to say to each other . The midterm elections are just seven months away .
+Obamacare numbers, primaries in a number of states will influence those elections .
+Summer Supreme Court ruling on Obamacare contraception mandate also closely watched .
+Fundraising figures and jobs numbers will also factor in midterms . As much as 30% of the vote could come from early balloting .
+Obama's next attorney general could be an LGBT trailblazer .
+Carly Fiorina thinking about a 2016 GOP presidential bid . Proposal would change winner-take-all system for electoral votes in 2008 race .
+Strategists: Formula based on congressional districts would help GOP win votes .
+Republicans say idea aims to attract presidential campaigns to California .
+Democrats accuse initiative's supporters of trying to grab their votes . Low turnout in congressional elections can bring surprises .
+Public distaste for Congress could mean fewer voters in November .
+CNN's Holland: Beware of aggregate polls .
+""All politics is local,"" as former House Speaker Tip O'Neill said . The likelihood that Obama and Romney each net 269 electoral votes is not so far-fetched .
+A CNN analysis finds eight scenarios that could yield a Electoral College tie .
+In the event of a tie, each state's House delegation casts a single vote for president .
+In 1825, the House awarded the presidency to John Quincy Adams . Paul Sracic: The selection of Cleveland to host the GOP convention makes a lot of sense .
+Ohio has been a key state in presidential elections, and every little bit helps, he says .
+Three counties -- Cuyahoga, Franklin, Hamilton -- will likely determine the next president . Authors: Some midterm elections are like tidal waves that remix the Washington scene .
+Democrats had their wave in 2006, Republicans in 2010, they say .
+But radical change in Washington from 2014 election may not happen, they say .
+Authors: Government shutdown isn't likely to change the outcome . Roland Martin says Election Day should be changed to the weekend .
+Weekday voting once made sense, but no longer, Martin says .
+Goal should be to make it easy for as many people to vote as possible, he says .
+Next president should work with Congress to make the switch, he says . Roland Martin says Election Day should be changed to the weekend .
+Weekday voting once made sense, but no longer, Martin says .
+Goal should be to make it easy for as many people to vote as possible, he says .
+Next president should work with Congress to make the switch, he says . Lopez Obrador also challenged the 2006 election results .
+Calderon was not declared president-elect until 2 months after the 2006 election .
+The presumed president-elect says it is time for the country to leave behind political rancor . The political parties will supervise, review and watch over the recount, IFE chief says .
+The official ballot count began Wednesday .
+Preliminary results give victory to PRI's Peña Nieto . NEW: Clinton wins in Ohio, Texas, CNN projects .
+NEW: McCain clinches GOP nomination; Huckabee drops out .
+NEW: Clinton wins Rhode Island; Obama wins Vermont . Republican David Jolly narrowly beat Democrat Alex Sink in a special election .
+Outside groups supporting Jolly poured more money into race than Democrats .
+Republicans feel they have found a winning issue on Obamacare . Nathaniel Persily: With election over, it's easy to forget voting snafus that plagued it .
+Obama alluded to needing to ""fix"" voting problems in his speech Tuesday .
+There's no national system for elections, so confusion abounds, Persily says .
+Persily: Heroic poll workers struggle with changing rules .",0.2637,0.0373,0.1048,0.1353,0.5251,0.0497,0.3128,0.1451,0.1982,,,,,,,,,

@@ -1,0 +1,70 @@
+USER QUERY
+================================================================================
+Education policy and developments in schools and universities
+
+INPUT NORMAL LDA SUMMARY
+================================================================================
+A research paper, released by the Department for Education, said, while ‘We’re going to have more to
+say on schools funding very shortly but what I can say is that I am absolutely fighting for the
+schools budget to be protected.’ Labour education spokesman Tristram Hunt said. ‘David Cameron’s
+flawed schools policy is damaging our education system and failing to close the learning gap between
+disadvantaged children and the rest.’ j.chapman@dailymail.co.uk. Chairman of Independent Schools
+Council Barnaby Lenon said university departments depend on private school students to keep running.
+It is extremely unfair to jeopardise young people’s education through what seems to be national
+mismanagement of change.’ Carey Ann Dodah, of Explore Learning, said, while ‘We have to be ambitious
+for our young people, if we don’t get it right at primary then it becomes much harder for children
+to catch up when they are in secondary schools.’ Asked whether the schools budget will be protected,
+Mrs Morgan said.
+
+LDA DISCOVERED TOPICS
+================================================================================
+
+Topic 1:
+Keywords: schools, said, young, people, budget, protected, unfair, catch, don, right
+
+Topic 2:
+Keywords: schools, education, university, school, council, departments, barnaby, students, private, independent
+
+Topic 3:
+Keywords: schools, said, education, say, absolutely, hunt, going, paper, shortly, released
+
+Topic 4:
+Keywords: children, learning, uk, policy, disadvantaged, dailymail, david, rest, flawed, cameron
+
+Topic 5:
+Keywords: schools, education, university, school, council, departments, barnaby, students, private, independent
+
+
+DETECTED TOPIC
+================================================================================
+Topic 3
+
+GENAI GENERATED SUMMARY
+================================================================================
+A research paper released by the Department for Education prompted statements regarding school
+budgets and educational policies. Labour education spokesman Tristram Hunt criticized David
+Cameron’s schools policy, stating that it is damaging the education system and failing to close the
+learning gap between disadvantaged children and others. Meanwhile, an education official commented
+on the protection of the schools budget, noting that more information would be shared shortly while
+emphasizing a commitment to fighting for the budget to be protected.   Additionally, Barnaby Lenon,
+chairman of the Independent Schools Council, stated that university departments depend on private
+school students to keep running. Carey Ann Dodah of Explore Learning expressed concerns about
+national mismanagement of change, describing it as extremely unfair to jeopardize young people's
+education. Dodah also emphasized the need to be ambitious for young people, noting that failing to
+get things right at the primary level makes it much harder for children to catch up once they reach
+secondary school.
+
+EVALUATION
+================================================================================
+ROUGE-1 Precision : 0.6957
+ROUGE-1 Recall : 0.6707
+ROUGE-1 F1 : 0.6829
+ROUGE-2 Precision : 0.4688
+ROUGE-2 Recall : 0.4518
+ROUGE-2 F1 : 0.4601
+ROUGE-L Precision : 0.5093
+ROUGE-L Recall : 0.4910
+ROUGE-L F1 : 0.5000
+Weighted Rouge Score : 0.5477
+Cosine Similarity : 0.9075
+RMS Error : 0.0219

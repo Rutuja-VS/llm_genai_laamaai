@@ -1,0 +1,80 @@
+User Query,Detected Topic,Generated Summary,Reference Summary,ROUGE-1,ROUGE-2,ROUGE-L,Weighted Rouge Score,Cosine Similarity,RMS Error,Precision,Recall,F1 Score,LDA Discovered Topics
+us elections,5,"Today, September 24, is National Voter Registration Day, which gives millions of Americans who aren't on the voter rolls a chance to easily register, while in 2012, more than 300,000 Americans registered to vote during the first National Voter Registration Day. Several mayoral elections will also be decided in November, including the race to lead New York City, America's largest metropolis, while to that end, more than 800 organizations, including the National Association of Secretaries of State, are taking part in the largest one-day effort of the year to register voters and secure their participation in the American political system. Nevertheless, between 126.5 million and 128.5 million Americans cast ballots this year, a report by the electorate study center. On Election Day, which falls on November 5, the outcomes of many major political races will be determined, including the governorships of New Jersey and Virginia.","Report: About 127 million votes cast, shattering 2004 record .
+Turnout percentage about 61 percent, compared with 1960's 67 percent .
+Early voting tracker: 31.7 million voted early in at least 30 early voting states .
+Another expert's estimate projects nearly 131 million Americans voted . David Frum: Tuesday's vote is subject to all manner of disputes between parties .
+He says U.S. voting system is locally controlled, gives too much power to politicians .
+Other democracies establish national standards and enforce them equally, he says .
+Frum: After dispute over 2000 election, reforms were promised but haven't materialized . Rosario Dawson: Today is National Voter Registration Day, making it easy to register .
+Dawson: Voters on November 5 will have many crucial races and initiatives to decide .
+So much is on the line, she says, we owe it to our communities to vote .
+Thousands of voter registration events are planned nationwide . Alex Castellanos says it takes some guesswork to predict outcome of such a close election .
+He says several factors make Mitt Romney more likely to win .
+Romney has made progress in reducing gender gap and may have an edge with independents .
+Castellanos: Obama hasn't cracked 50% barrier, and his 2008 win looks unlikely to repeat . Find out why a set of tax cuts is at the top of the congressional agenda .
+Chew over a report on a decline in healthy eating habits .
+Consider why some Americans are seeking employment opportunities overseas .
+Use the Daily Discussion to help students understand today's featured news stories .",0.3111111111111111,0.0694789081885856,0.1234567901234568,0.1823251539380571,0.7079134,0.03900364,0.3604651162790697,0.1901840490797546,0.248995983935743,
+us elections,2,"But this year, with so many people participating in early and absentee voting ahead of the election, there may not be a large flood of absentee ballots, he said. Because voting is the bedrock of our democracy and how every American takes ownership of the communities where we live, work and play. Like a lot of countries, Cuba's economy is struggling, and the government is planning to lay off at least half a million workers over the next six months, while nationwide, early votes totaled at least 31.7 million in at least 30 early voting states, said Michael McDonald, a professor at George Mason University. The percentage of American adults who eat enough fruit has actually decreased in the past decade, while a new poll from the conservative American Future Fund has Romney within a point in blue-collar Minnesota.","Report: About 127 million votes cast, shattering 2004 record .
+Turnout percentage about 61 percent, compared with 1960's 67 percent .
+Early voting tracker: 31.7 million voted early in at least 30 early voting states .
+Another expert's estimate projects nearly 131 million Americans voted . David Frum: Tuesday's vote is subject to all manner of disputes between parties .
+He says U.S. voting system is locally controlled, gives too much power to politicians .
+Other democracies establish national standards and enforce them equally, he says .
+Frum: After dispute over 2000 election, reforms were promised but haven't materialized . Rosario Dawson: Today is National Voter Registration Day, making it easy to register .
+Dawson: Voters on November 5 will have many crucial races and initiatives to decide .
+So much is on the line, she says, we owe it to our communities to vote .
+Thousands of voter registration events are planned nationwide . Alex Castellanos says it takes some guesswork to predict outcome of such a close election .
+He says several factors make Mitt Romney more likely to win .
+Romney has made progress in reducing gender gap and may have an edge with independents .
+Castellanos: Obama hasn't cracked 50% barrier, and his 2008 win looks unlikely to repeat . Find out why a set of tax cuts is at the top of the congressional agenda .
+Chew over a report on a decline in healthy eating habits .
+Consider why some Americans are seeking employment opportunities overseas .
+Use the Daily Discussion to help students understand today's featured news stories .",0.3182,0.0558,0.1263,0.1819,0.5941,0.046,0.3366,0.1878,0.2411,"Topic 1: | Keywords: obama, vote, election, time, poll, romney, points, polls, independents, final
+Topic 2: | Keywords: government, said, american, going, elections, economy, blanco, voting, year, chiou
+Topic 3: | Keywords: president, romney, electoral, obama, canada, independent, states, voting, election, democrats
+Topic 4: | Keywords: turnout, obama, voters, percent, states, election, campaign, president, record, center
+Topic 5: | Keywords: voter, americans, azuz, national, america, september, city, political, vote, year
+"
+us elections,2,"But this year, with so many people participating in early and absentee voting ahead of the election, there may not be a large flood of absentee ballots, he said. Because voting is the bedrock of our democracy and how every American takes ownership of the communities where we live, work and play. Like a lot of countries, Cuba's economy is struggling, and the government is planning to lay off at least half a million workers over the next six months, while nationwide, early votes totaled at least 31.7 million in at least 30 early voting states, said Michael McDonald, a professor at George Mason University. The percentage of American adults who eat enough fruit has actually decreased in the past decade, while a new poll from the conservative American Future Fund has Romney within a point in blue-collar Minnesota.","Report: About 127 million votes cast, shattering 2004 record .
+Turnout percentage about 61 percent, compared with 1960's 67 percent .
+Early voting tracker: 31.7 million voted early in at least 30 early voting states .
+Another expert's estimate projects nearly 131 million Americans voted . David Frum: Tuesday's vote is subject to all manner of disputes between parties .
+He says U.S. voting system is locally controlled, gives too much power to politicians .
+Other democracies establish national standards and enforce them equally, he says .
+Frum: After dispute over 2000 election, reforms were promised but haven't materialized . Rosario Dawson: Today is National Voter Registration Day, making it easy to register .
+Dawson: Voters on November 5 will have many crucial races and initiatives to decide .
+So much is on the line, she says, we owe it to our communities to vote .
+Thousands of voter registration events are planned nationwide . Alex Castellanos says it takes some guesswork to predict outcome of such a close election .
+He says several factors make Mitt Romney more likely to win .
+Romney has made progress in reducing gender gap and may have an edge with independents .
+Castellanos: Obama hasn't cracked 50% barrier, and his 2008 win looks unlikely to repeat . Find out why a set of tax cuts is at the top of the congressional agenda .
+Chew over a report on a decline in healthy eating habits .
+Consider why some Americans are seeking employment opportunities overseas .
+Use the Daily Discussion to help students understand today's featured news stories .",0.3182,0.0558,0.1263,0.1668,0.5941,0.046,0.3366,0.1878,0.2411,"Topic 1: | Keywords: obama, vote, election, time, poll, romney, points, polls, independents, final
+Topic 2: | Keywords: government, said, american, going, elections, economy, blanco, voting, year, chiou
+Topic 3: | Keywords: president, romney, electoral, obama, canada, independent, states, voting, election, democrats
+Topic 4: | Keywords: turnout, obama, voters, percent, states, election, campaign, president, record, center
+Topic 5: | Keywords: voter, americans, azuz, national, america, september, city, political, vote, year
+"
+us elections,2,"But this year, with so many people participating in early and absentee voting ahead of the election, there may not be a large flood of absentee ballots, he said. Because voting is the bedrock of our democracy and how every American takes ownership of the communities where we live, work and play. Like a lot of countries, Cuba's economy is struggling, and the government is planning to lay off at least half a million workers over the next six months, while nationwide, early votes totaled at least 31.7 million in at least 30 early voting states, said Michael McDonald, a professor at George Mason University. The percentage of American adults who eat enough fruit has actually decreased in the past decade, while a new poll from the conservative American Future Fund has Romney within a point in blue-collar Minnesota.","Report: About 127 million votes cast, shattering 2004 record .
+Turnout percentage about 61 percent, compared with 1960's 67 percent .
+Early voting tracker: 31.7 million voted early in at least 30 early voting states .
+Another expert's estimate projects nearly 131 million Americans voted . David Frum: Tuesday's vote is subject to all manner of disputes between parties .
+He says U.S. voting system is locally controlled, gives too much power to politicians .
+Other democracies establish national standards and enforce them equally, he says .
+Frum: After dispute over 2000 election, reforms were promised but haven't materialized . Rosario Dawson: Today is National Voter Registration Day, making it easy to register .
+Dawson: Voters on November 5 will have many crucial races and initiatives to decide .
+So much is on the line, she says, we owe it to our communities to vote .
+Thousands of voter registration events are planned nationwide . Alex Castellanos says it takes some guesswork to predict outcome of such a close election .
+He says several factors make Mitt Romney more likely to win .
+Romney has made progress in reducing gender gap and may have an edge with independents .
+Castellanos: Obama hasn't cracked 50% barrier, and his 2008 win looks unlikely to repeat . Find out why a set of tax cuts is at the top of the congressional agenda .
+Chew over a report on a decline in healthy eating habits .
+Consider why some Americans are seeking employment opportunities overseas .
+Use the Daily Discussion to help students understand today's featured news stories .",0.3182,0.0558,0.1263,0.1668,0.5941,0.046,0.3366,0.1878,0.2411,"Topic 1: | Keywords: obama, vote, election, time, poll, romney, points, polls, independents, final
+Topic 2: | Keywords: government, said, american, going, elections, economy, blanco, voting, year, chiou
+Topic 3: | Keywords: president, romney, electoral, obama, canada, independent, states, voting, election, democrats
+Topic 4: | Keywords: turnout, obama, voters, percent, states, election, campaign, president, record, center
+Topic 5: | Keywords: voter, americans, azuz, national, america, september, city, political, vote, year
+"

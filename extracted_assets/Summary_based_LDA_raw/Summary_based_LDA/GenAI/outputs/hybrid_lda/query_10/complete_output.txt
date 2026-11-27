@@ -1,0 +1,76 @@
+USER QUERY
+================================================================================
+Climate change and global environmental developments
+
+INPUT NORMAL LDA SUMMARY
+================================================================================
+(CNN) -- Man-made climate change threatens to stress water resources, challenge crops and livestock,
+raise sea levels and adversely affect human health, a report released by the Obama administration,
+while evidence and Causes report, released today, addresses new issues such as the recent slowing in
+the increase of world temperatures and how heat-trapping gases are connected to extreme weather. The
+draft report says that 'freshwater-related risks of climate change increase significantly with
+increasing greenhouse gas emissions', and says competition for freshwater will increase as renewable
+ground water and surface water resources dwindle. Is the result of six years’ work by UN’s
+Intergovernmental Panel on Climate Change (IPCC), which is seen as the world authority on the extent
+of climate change and what is causing it – on which governments including Britain’s base their green
+policies, while these are the key findings of the 4th edition of the GLOBE Climate Legislation
+Study, released 27 February, the only compendium of climate legislative action created by
+legislators from around the world, and the most comprehensive audit yet of the extent and breadth of
+the emerging legislative response to climate change. A report in the Independent, the report shows
+that the effect of this predicted climate change on Britain will be comparatively small, and will
+include rising food prices, worse air pollution leading to increased asthma and hay fever.
+
+LDA DISCOVERED TOPICS
+================================================================================
+
+Topic 1:
+Keywords: resources, water, increase, report, predicted, pollution, shows, small, prices, rising
+
+Topic 2:
+Keywords: resources, water, increase, report, predicted, pollution, shows, small, prices, rising
+
+Topic 3:
+Keywords: resources, water, increase, report, predicted, pollution, shows, small, prices, rising
+
+Topic 4:
+Keywords: report, released, resources, water, increase, world, temperatures, today, weather, threatens
+
+Topic 5:
+Keywords: climate, change, report, legislative, extent, britain, freshwater, says, world, water
+
+
+DETECTED TOPIC
+================================================================================
+Topic 5
+
+GENAI GENERATED SUMMARY
+================================================================================
+A report released by the Obama administration states that man-made climate change threatens water
+resources, crops, livestock, sea levels, and human health, while addressing issues like the recent
+slowing of world temperature increases and the connection between heat-trapping gases and extreme
+weather. According to the draft report, freshwater-related risks will increase significantly
+alongside rising greenhouse gas emissions, leading to greater competition for dwindling renewable
+groundwater and surface water resources.   Additionally, the United Nations’ Intergovernmental Panel
+on Climate Change (IPCC)—recognized as the world authority on climate change extent and causes, upon
+which governments such as Britain base green policies—completed six years of work resulting in
+findings highlighted alongside the 4th edition of the GLOBE Climate Legislation Study released on
+February 27. The GLOBE study serves as the only compendium of climate legislative action created by
+global legislators and provides a comprehensive audit of emerging legislative responses.   According
+to a report in *The Independent*, the predicted impact of climate change on Britain will be
+comparatively small, though it will include rising food prices and worse air pollution that leads to
+increased rates of asthma and hay fever.
+
+EVALUATION
+================================================================================
+ROUGE-1 Precision : 0.8579
+ROUGE-1 Recall : 0.7149
+ROUGE-1 F1 : 0.7799
+ROUGE-2 Precision : 0.5026
+ROUGE-2 Recall : 0.4185
+ROUGE-2 F1 : 0.4567
+ROUGE-L Precision : 0.6789
+ROUGE-L Recall : 0.5658
+ROUGE-L F1 : 0.6172
+Weighted Rouge Score : 0.6180
+Cosine Similarity : 0.9525
+RMS Error : 0.0157

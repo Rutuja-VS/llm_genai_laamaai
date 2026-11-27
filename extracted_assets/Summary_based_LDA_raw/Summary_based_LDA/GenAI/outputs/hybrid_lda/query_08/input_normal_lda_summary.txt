@@ -1,0 +1,12 @@
+INPUT NORMAL LDA SUMMARY
+================================================================================
+Facebook said threats like malware and phishing (example of a tagging scam is pictured) typically go
+after multiple targets, and a successful attack at one place makes it easier to take over systems
+elsewhere. The year 2014 has seen a series of high-profile cyber security issues, including the
+Heartbleed bug that affected the encryption and protection of personal data online, as well as the
+hacking of eBay's servers that saw passwords and user names compromised. A separate report by the
+security firm FireEye said a long-running effort to hack into US defence contractors, Eastern
+European governments and European security organisations is 'likely sponsored by the Russian
+government.'. "The fundamental fact is cyber criminals are highly organized with sophisticated
+corporate structures and business chains," said Michael Fraser, director of the Communications Law
+Centre at the University of Technology Sydney in Australia.

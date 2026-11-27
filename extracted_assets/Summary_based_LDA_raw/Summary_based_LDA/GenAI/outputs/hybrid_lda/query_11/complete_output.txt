@@ -1,0 +1,70 @@
+USER QUERY
+================================================================================
+Extreme weather events and natural disasters
+
+INPUT NORMAL LDA SUMMARY
+================================================================================
+Severe weather warnings were issued as thunderstorms swept across South Australia and Victoria late,
+with the electrical storm causing thousands of homes to lose power and major delays to public
+transport. While ice storms and snow wreak havoc in parts of the country, the bigger story that's
+brewing is about rain and a severe storm event, says CNN meteorologist Jennifer Gray. There is
+debate over how climate change affects such weather patterns but the NOAA-led "state of the climate"
+report said La Niña-related heat waves are now 20 times more likely to occur than 50 years ago,
+while jake Crouch, a climate scientist at the National Climatic Data Center, said weather patterns
+-- including the jet stream or the ocean-atmosphere systems in the Pacific known as El Niño and La
+Niña -- have a great effect on weather. BoM issued a strong wind warning for several areas in South
+Australia, including Adelaide Metropolitan Waters, Central Coast, South Central Coast, Spencer Gulf
+and Gulf St Vincent.
+
+LDA DISCOVERED TOPICS
+================================================================================
+
+Topic 1:
+Keywords: weather, climate, patterns, said, niña, la, including, state, scientist, years
+
+Topic 2:
+Keywords: storm, severe, issued, australia, transport, thousands, swept, thunderstorms, lose, power
+
+Topic 3:
+Keywords: storm, severe, issued, australia, south, including, snow, says, ice, rain
+
+Topic 4:
+Keywords: storm, severe, issued, australia, south, including, snow, says, ice, rain
+
+Topic 5:
+Keywords: south, central, gulf, coast, warning, spencer, st, strong, bom, metropolitan
+
+
+DETECTED TOPIC
+================================================================================
+Topic 5
+
+GENAI GENERATED SUMMARY
+================================================================================
+Severe weather warnings were issued as thunderstorms swept across South Australia and Victoria late
+in the day. The electrical storm caused thousands of homes to lose power and led to major delays in
+public transport.   According to CNN meteorologist Jennifer Gray, while ice storms and snow wreak
+havoc in parts of the country, the larger brewing story involves rain and a severe storm event.
+Regarding climate change, debate surrounds how it affects such weather patterns. However, a NOAA-led
+"state of the climate" report stated that La Niña-related heat waves are now 20 times more likely to
+occur than they were 50 years ago. Additionally, National Climatic Data Center climate scientist
+Jake Crouch noted that weather patterns—such as the jet stream and the Pacific ocean-atmosphere
+systems known as El Niño and La Niña—greatly affect weather.  In response to the conditions, the
+Bureau of Meteorology (BoM) issued strong wind warnings for several areas in South Australia. The
+affected locations included Adelaide Metropolitan Waters, Central Coast, South Central Coast,
+Spencer Gulf, and Gulf St Vincent.
+
+EVALUATION
+================================================================================
+ROUGE-1 Precision : 0.8222
+ROUGE-1 Recall : 0.8706
+ROUGE-1 F1 : 0.8457
+ROUGE-2 Precision : 0.6369
+ROUGE-2 Recall : 0.6746
+ROUGE-2 F1 : 0.6552
+ROUGE-L Precision : 0.7167
+ROUGE-L Recall : 0.7588
+ROUGE-L F1 : 0.7371
+Weighted Rouge Score : 0.7460
+Cosine Similarity : 0.9703
+RMS Error : 0.0124

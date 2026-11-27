@@ -1,0 +1,16 @@
+GENAI GENERATED SUMMARY
+================================================================================
+Artificial intelligence and machine learning are increasingly evident in current technology, such as
+Google’s self-driving car project, the search function in Google+ Photos, and Google Now, as noted
+by Andrew Sheehy of Generator Research. In related developments, robots have been taught to cook
+using an advanced application of artificial intelligence known as "deep learning."   Despite these
+technological advancements, experts have raised concerns about the potential dangers of AI research.
+Tesla founder Elon Musk posted tweets warning that a horrific "Terminator-like" scenario could
+emerge from artificial intelligence, echoing similar comments he made in June.   Regarding the
+nature of machine intelligence, Sheehy compared it to historical milestones like IBM's Deep Blue. He
+noted that while Deep Blue displayed signs of intelligence within a narrow sphere, it lacked
+consciousness. To achieve true consciousness, Sheehy explained that systems would need the ability
+to examine and identify the rules originally programmed by humans.   To further progress in the
+field, the Allen Institute for Artificial Intelligence (AI2) was recently launched in Seattle. The
+institute aims to conduct basic research focused on machine reading and the understanding of text,
+which will allow the broader community to pursue further innovations in artificial intelligence.

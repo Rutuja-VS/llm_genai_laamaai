@@ -1,0 +1,128 @@
+User Query,LDA Discovered Topics,Detected Topic,Generated Summary,Reference Summary,ROUGE-1,ROUGE-2,ROUGE-L,Weighted Rouge Score,Cosine Similarity,RMS Error,Precision,Recall,F1 Score
+us elections,"Topic 1:  | Keywords: election, votes, november, party, president, day, republican, electoral, candidate, just
+Topic 2:  | Keywords: election, said, turnout, votes, republicans, 2004, voter, presidential, electoral, voters
+Topic 3:  | Keywords: election, elections, vote, results, lopez, obrador, day, political, midterm, politics
+Topic 4:  | Keywords: voting, states, voters, going, percent, obama, democrats, work, ohio, cleveland
+Topic 5:  | Keywords: obama, vote, president, state, voters, house, party, democratic, gop, mexico
+",5,"The article covers various political campaigns, polling data, electoral mechanics, and historical contexts across multiple election cycles. Democrat Barack Obama’s campaign built a sophisticated local organization in key states, energizing voters to register and cast early ballots. Conversely, Al Gore’s campaign previously asked a judge to extend voting by three hours exclusively in the heavily Democratic city. Polls such as the Politico/GW Battleground Poll and PurplePoll showed tight margins among independent voters between 43% and 45%, while likely voter surveys placed Obama around 47% to 48%. Some observers argued that certain polls were overweighted with Democrats, and anticipated that public opinion and exit polls might underreport the Republican vote.
+
+In legislative and regional races, Republicans faced potential defeat and internal finger-pointing in Florida's 13th Congressional District special election, where a win by Democrat Alex Sink would sting the GOP. In New Hampshire, GOP sources reported receiving calls from Brown or his allies regarding a potential Senate campaign staff. Republicans aimed to frame midterms as a referendum on the federal health care law, while Democrats highlighted their voter-turnout systems. Politico reported Republicans holding back spending in Michigan's Senate race due to a Democratic lead. 
+
+Electoral system discussions highlighted proposals like allocating electoral votes by congressional districts, which Maryland passed subject to conditions, contrasting with past rejections in Colorado. Turnout typically drops sharply in midterms compared to presidential elections. If no candidate reaches a majority of electoral votes, the House of Representatives could elect the president by January, with each state delegation casting a single vote, while the Senate would separately elect the vice president. Finally, political dynamics noted that Republicans defend more House seats, Democrats face challenges in Republican-leaning states, and partisan loyalties heavily influence voting behavior.","Report: About 127 million votes cast, shattering 2004 record .
+Turnout percentage about 61 percent, compared with 1960's 67 percent .
+Early voting tracker: 31.7 million voted early in at least 30 early voting states .
+Another expert's estimate projects nearly 131 million Americans voted . David Frum: Tuesday's vote is subject to all manner of disputes between parties .
+He says U.S. voting system is locally controlled, gives too much power to politicians .
+Other democracies establish national standards and enforce them equally, he says .
+Frum: After dispute over 2000 election, reforms were promised but haven't materialized . Rosario Dawson: Today is National Voter Registration Day, making it easy to register .
+Dawson: Voters on November 5 will have many crucial races and initiatives to decide .
+So much is on the line, she says, we owe it to our communities to vote .
+Thousands of voter registration events are planned nationwide . Alex Castellanos says it takes some guesswork to predict outcome of such a close election .
+He says several factors make Mitt Romney more likely to win .
+Romney has made progress in reducing gender gap and may have an edge with independents .
+Castellanos: Obama hasn't cracked 50% barrier, and his 2008 win looks unlikely to repeat . Find out why a set of tax cuts is at the top of the congressional agenda .
+Chew over a report on a decline in healthy eating habits .
+Consider why some Americans are seeking employment opportunities overseas .
+Use the Daily Discussion to help students understand today's featured news stories . The special election for Florida's 13th district is Tuesday and the GOP predicts defeat .
+Republicans at CPAC had little to say to women, minority and young voters .
+Chris Christie is to focus on his anti-abortion message .
+Christie and Bobby Jindal have little to say to each other . The midterm elections are just seven months away .
+Obamacare numbers, primaries in a number of states will influence those elections .
+Summer Supreme Court ruling on Obamacare contraception mandate also closely watched .
+Fundraising figures and jobs numbers will also factor in midterms . As much as 30% of the vote could come from early balloting .
+Obama's next attorney general could be an LGBT trailblazer .
+Carly Fiorina thinking about a 2016 GOP presidential bid . Proposal would change winner-take-all system for electoral votes in 2008 race .
+Strategists: Formula based on congressional districts would help GOP win votes .
+Republicans say idea aims to attract presidential campaigns to California .
+Democrats accuse initiative's supporters of trying to grab their votes . Low turnout in congressional elections can bring surprises .
+Public distaste for Congress could mean fewer voters in November .
+CNN's Holland: Beware of aggregate polls .
+""All politics is local,"" as former House Speaker Tip O'Neill said . The likelihood that Obama and Romney each net 269 electoral votes is not so far-fetched .
+A CNN analysis finds eight scenarios that could yield a Electoral College tie .
+In the event of a tie, each state's House delegation casts a single vote for president .
+In 1825, the House awarded the presidency to John Quincy Adams . Paul Sracic: The selection of Cleveland to host the GOP convention makes a lot of sense .
+Ohio has been a key state in presidential elections, and every little bit helps, he says .
+Three counties -- Cuyahoga, Franklin, Hamilton -- will likely determine the next president . Authors: Some midterm elections are like tidal waves that remix the Washington scene .
+Democrats had their wave in 2006, Republicans in 2010, they say .
+But radical change in Washington from 2014 election may not happen, they say .
+Authors: Government shutdown isn't likely to change the outcome . Roland Martin says Election Day should be changed to the weekend .
+Weekday voting once made sense, but no longer, Martin says .
+Goal should be to make it easy for as many people to vote as possible, he says .
+Next president should work with Congress to make the switch, he says . Roland Martin says Election Day should be changed to the weekend .
+Weekday voting once made sense, but no longer, Martin says .
+Goal should be to make it easy for as many people to vote as possible, he says .
+Next president should work with Congress to make the switch, he says . Lopez Obrador also challenged the 2006 election results .
+Calderon was not declared president-elect until 2 months after the 2006 election .
+The presumed president-elect says it is time for the country to leave behind political rancor . The political parties will supervise, review and watch over the recount, IFE chief says .
+The official ballot count began Wednesday .
+Preliminary results give victory to PRI's Peña Nieto . NEW: Clinton wins in Ohio, Texas, CNN projects .
+NEW: McCain clinches GOP nomination; Huckabee drops out .
+NEW: Clinton wins Rhode Island; Obama wins Vermont . Republican David Jolly narrowly beat Democrat Alex Sink in a special election .
+Outside groups supporting Jolly poured more money into race than Democrats .
+Republicans feel they have found a winning issue on Obamacare . Nathaniel Persily: With election over, it's easy to forget voting snafus that plagued it .
+Obama alluded to needing to ""fix"" voting problems in his speech Tuesday .
+There's no national system for elections, so confusion abounds, Persily says .
+Persily: Heroic poll workers struggle with changing rules .",0.272,0.0514,0.1044,0.1426,0.5872,0.0464,0.3842,0.1714,0.2371
+elections,"Topic 1:  | Keywords: election, state, vote, states, ohio, party, president, republicans, obama, electoral
+Topic 2:  | Keywords: election, party, obama, vote, said, electoral, votes, polls, democratic, voters
+Topic 3:  | Keywords: election, vote, party, said, time, political, government, votes, mexico, voters
+Topic 4:  | Keywords: political, new, elections, election, voters, republicans, obama, democrats, voting, said
+Topic 5:  | Keywords: election, party, elections, state, house, democrats, day, majority, said, president
+",4,"The provided article addresses various aspects of elections, voting systems, and political dynamics both in the United States and globally. In the U.S., local governments uniquely choose how votes are cast and counted, leading to logistical challenges like lengthy lines in St. Louis City. The system features numerous elected offices and issues, but critics argue that partisan control over voting schedules, polling places, and redistricting—such as in Ohio, Texas, and Florida—allows parties to tilt the playing field. For example, George Mason University professor Michael McDonald notes that complete party control over the process can influence election outcomes for an entire decade. 
+
+Nationwide, Democrats have relied on California's 55 electoral votes, though opponents have criticized proposals concerning the state's allocation. Ahead of elections, organizations and groups like the National Association of Secretaries of State engage in voter registration efforts. Factors such as early voting strategies, polling accuracy, and even local weather conditions on Election Day can significantly impact closely contested races, including Senate battles and gubernatorial contests in states like New Jersey and Virginia.
+
+Internationally, the text notes differences in electoral systems, such as the UK and other democracies where majority rule is rare due to multiple parties, and Israel, where coalition building follows elections. Furthermore, reports like ""Deepening Democracy"" emphasize the importance of electoral integrity, political equality, and addressing unregulated money in politics to prevent instability and maintain public confidence in democratic systems.","David Frum: Tuesday's vote is subject to all manner of disputes between parties .
+He says U.S. voting system is locally controlled, gives too much power to politicians .
+Other democracies establish national standards and enforce them equally, he says .
+Frum: After dispute over 2000 election, reforms were promised but haven't materialized . Proposal would change winner-take-all system for electoral votes in 2008 race .
+Strategists: Formula based on congressional districts would help GOP win votes .
+Republicans say idea aims to attract presidential campaigns to California .
+Democrats accuse initiative's supporters of trying to grab their votes . NEW: A top Egyptian election official reports 50% turnout through the second day of voting .
+NEW: He details the vote-counting procedures aimed at ensuring fairness and credibility .
+If none of the 13 presidential candidates gets a majority, there will be a run-off .
+The elections could help bring security to Egypt's people, a former U.N. official says . Iraq held a free and fair election for parliament on Sunday, says David Frum .
+He says Iraq can be a model democracy for the Arab world .
+President George W. Bush spoke of ""hopeful signs of a desire for freedom"" in the region .
+Frum: Biggest obstacle to democracy in Middle East is the influence of oil wealth . Japanese begin voting in snap parliamentary elections .
+Dismal quarter pushes Japan into recession, prompting snap elections .
+Japan's PM Shinzo Abe frames election as a referendum on his 'Abenomics' policies . Authors: Some midterm elections are like tidal waves that remix the Washington scene .
+Democrats had their wave in 2006, Republicans in 2010, they say .
+But radical change in Washington from 2014 election may not happen, they say .
+Authors: Government shutdown isn't likely to change the outcome . A general election must take place in the UK at least every five years .
+The power of the monarchy has gradually dwindled since the 17th century .
+Power in the UK parliament rests with the lower house, known as the Commons .
+The last parliament where no party had a majority was in 1974 -- analysts predict it will happen in 2010 . Rosario Dawson: Today is National Voter Registration Day, making it easy to register .
+Dawson: Voters on November 5 will have many crucial races and initiatives to decide .
+So much is on the line, she says, we owe it to our communities to vote .
+Thousands of voter registration events are planned nationwide . Low turnout in congressional elections can bring surprises .
+Public distaste for Congress could mean fewer voters in November .
+CNN's Holland: Beware of aggregate polls .
+""All politics is local,"" as former House Speaker Tip O'Neill said . Kofi Annan: Democracy is a universal value and aspiration, unbound by region or culture .
+Annan: For democracy to fulfill its potential, we must have fair and credible elections .
+He says threats to democracies -- both old and new -- must be overcome .
+Annan: We can grade countries on their elections and sound off alarms on electoral malpractice . Election result leaves Israel more divided than ever .
+Benjamin Netanyahu can look left or right for coalition partners .
+His group lost votes to more right-wing parties and a center-left bloc .
+Whoever rules, it is not clear they'll be able to provide answers to Israel's pressing problems . Nathaniel Persily: With election over, it's easy to forget voting snafus that plagued it .
+Obama alluded to needing to ""fix"" voting problems in his speech Tuesday .
+There's no national system for elections, so confusion abounds, Persily says .
+Persily: Heroic poll workers struggle with changing rules . Paul Sracic: The selection of Cleveland to host the GOP convention makes a lot of sense .
+Ohio has been a key state in presidential elections, and every little bit helps, he says .
+Three counties -- Cuyahoga, Franklin, Hamilton -- will likely determine the next president . Lopez Obrador also challenged the 2006 election results .
+Calderon was not declared president-elect until 2 months after the 2006 election .
+The presumed president-elect says it is time for the country to leave behind political rancor . Governors play a big role in the redistricting process .
+Theoretically, redistricting could cause a shift in the balance of power .
+This year, 18 states are expected to gain or lose representation in the House .
+When a state has to change just one seat, the districts in the state stand to be redrawn . Voting in the month-long exercise was spread across 28 states .
+India is scheduled to hold the vote count on Saturday .
+Prime Minister Manmohan Singh's Congress party seeking re-election . Voting in the month-long exercise was spread across 28 states .
+India is scheduled to hold the vote count on Saturday .
+Prime Minister Manmohan Singh's Congress party seeking re-election . As much as 30% of the vote could come from early balloting .
+Obama's next attorney general could be an LGBT trailblazer .
+Carly Fiorina thinking about a 2016 GOP presidential bid . Alex Castellanos says it takes some guesswork to predict outcome of such a close election .
+He says several factors make Mitt Romney more likely to win .
+Romney has made progress in reducing gender gap and may have an edge with independents .
+Castellanos: Obama hasn't cracked 50% barrier, and his 2008 win looks unlikely to repeat . Pakistan holding elections on February 18 .
+Nation has parliamentary system of government .
+Elections to the assemblies take place every five years .",0.2531,0.0213,0.092,0.1221,0.494,0.0513,0.3614,0.129,0.1902

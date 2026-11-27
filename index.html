@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI News Summarization</title>
+
+<style>
+
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    color: #172033;
+}
+
+header {
+    background: white;
+    padding: 22px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   MODEL BUTTONS
+========================= */
+
+.model-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.model-btn {
+    padding: 10px 18px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.model-btn.active {
+    background: #172033;
+    color: white;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 0 25px;
+}
+
+
+/* =========================
+   QUERY BOX
+========================= */
+
+.query-box {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.query-box label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.query-row {
+    display: flex;
+    gap: 12px;
+}
+
+.query-row input {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.generate-btn {
+    background: #172033;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.generate-btn:disabled {
+    background: #777;
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   TABS
+========================= */
+
+.tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    padding: 12px 18px;
+    border: none;
+    background: #e9edf3;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tab-btn.active {
+    background: #172033;
+    color: white;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+
+/* =========================
+   SUMMARY CARDS
+========================= */
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.pipeline {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.summary-text {
+    color: #555;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   DETAILS
+========================= */
+
+.detail-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.detail-card h3 {
+    margin-bottom: 10px;
+}
+
+.detail-content {
+    background: #f5f7fb;
+    padding: 15px;
+    border-radius: 8px;
+    color: #555;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   NORMAL VISUALIZATION
+========================= */
+
+.visual-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 20px;
+}
+
+.visual-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    min-height: 250px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.visual-placeholder {
+    height: 180px;
+    margin-top: 15px;
+    border-radius: 8px;
+    background: #f1f3f7;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #999;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+/* Visualization dynamic widgets */
+.visual-bar-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.visual-bar-item {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    gap: 10px;
+}
+
+.visual-bar-label {
+    width: 110px;
+    font-weight: bold;
+    color: #333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.visual-bar-track {
+    flex: 1;
+    background: #e2e8f0;
+    height: 12px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.visual-bar-fill {
+    background: #172033;
+    height: 100%;
+    border-radius: 6px;
+}
+
+.visual-bar-val {
+    width: 50px;
+    text-align: right;
+    font-weight: bold;
+    color: #555;
+}
+
+.wordcloud-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-content: center;
+    justify-content: center;
+}
+
+.wordcloud-tag {
+    background: #e9edf3;
+    color: #172033;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   EVALUATION TABLE
+========================= */
+
+.table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 13px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: #f1f3f7;
+}
+
+
+/* =====================================================
+   MODEL COMPARISON TAB
+===================================================== */
+
+
+/* HEADER */
+
+.comparison-intro {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.comparison-intro h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.comparison-intro p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.fixed-dataset {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 16px;
+    background: #f1f3f7;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+
+/* MODEL CARDS */
+
+.model-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.model-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.model-card h3 {
+    margin-bottom: 10px;
+}
+
+.model-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* SECTION TITLE */
+
+.section-title {
+    margin: 35px 0 15px;
+}
+
+.section-title h2 {
+    font-size: 23px;
+}
+
+.section-title p {
+    color: #777;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   30 ARTICLE GALLERY
+========================= */
+
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+
+/* EMPTY IMAGE BOX */
+
+.article-box {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.article-image {
+    height: 170px;
+
+    background: #eef1f5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #9aa0a8;
+    font-size: 14px;
+}
+
+
+/* ARTICLE NUMBER */
+
+.article-info {
+    padding: 13px;
+}
+
+.article-info h4 {
+    margin-bottom: 4px;
+}
+
+.article-info p {
+    color: #888;
+    font-size: 12px;
+}
+
+
+/* =========================
+   COMPARISON VISUALIZATIONS
+========================= */
+
+.comparison-visual-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+
+/* EMPTY VISUALIZATION BOX */
+
+.comparison-visual {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    min-height: 300px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.comparison-visual h3 {
+    margin-bottom: 5px;
+}
+
+.comparison-visual p {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+
+/* IMAGE AREA */
+
+.visual-image-box {
+
+    height: 220px;
+
+    background: #f1f3f7;
+
+    border: 2px dashed #d5d9df;
+
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #9aa0a8;
+    text-align: center;
+}
+
+
+/* =========================
+   NOTE
+========================= */
+
+.comparison-note {
+
+    margin-top: 25px;
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    color: #666;
+
+    line-height: 1.6;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 1000px) {
+
+    .article-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media(max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .query-row {
+        flex-direction: column;
+    }
+
+    .article-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .comparison-visual-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header>
+
+    <div>
+
+        <div class="logo">
+            📰 summarisation
+            
+        </div>
+
+        <div class="subtitle">
+            Multi-model summarization and comparison system
+        </div>
+
+    </div>
+
+
+    <div class="model-buttons">
+
+        <button class="model-btn active" onclick="selectModel('LLaMA', this)">
+             LLaMA
+        </button>
+
+        <button class="model-btn" onclick="selectModel('GenAI', this)">
+             GenAI
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<div class="container">
+
+
+<!-- =====================================================
+     QUERY
+===================================================== -->
+
+<div class="query-box">
+
+    <label for="queryInput">
+        Enter your query
+    </label>
+
+    <div class="query-row">
+
+        <input
+            type="text"
+            id="queryInput"
+            placeholder="Example: Artificial Intelligence in healthcare"
+        >
+
+        <button class="generate-btn" id="generateBtn" onclick="generateSummaries()">
+            Generate
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     TABS
+===================================================== -->
+
+<div class="tabs">
+
+    <button
+        class="tab-btn active"
+        onclick="openTab('summaries', this)">
+        Summaries
+    </button>
+
+    <button
+        class="tab-btn"
+        onclick="openTab('details', this)">
+        Details
+    </button>
+
+    <button
+        class="tab-btn"
+        onclick="openTab('visualization', this)">
+        Visualization
+    </button>
+
+    <button
+        class="tab-btn"
+        onclick="openTab('evaluation', this)">
+        Evaluation
+    </button>
+
+    <button
+        class="tab-btn"
+        onclick="openTab('comparison', this)">
+        Model Comparison
+    </button>
+
+</div>
+
+
+
+<!-- =====================================================
+     SUMMARIES TAB
+===================================================== -->
+
+<div id="summaries" class="tab-content active">
+
+    <div class="summary-grid">
+
+
+        <div class="card">
+
+            <h3>K-Means Summary</h3>
+
+            <div class="pipeline">
+                K-Means → Summary
+            </div>
+
+            <p class="summary-text" id="summary-kmeans">
+                Generated K-Means summary will appear here.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>DBSCAN Summary</h3>
+
+            <div class="pipeline">
+                DBSCAN → Summary
+            </div>
+
+            <p class="summary-text" id="summary-dbscan">
+                Generated DBSCAN summary will appear here.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Normal LDA Summary</h3>
+
+            <div class="pipeline" id="lda-pipeline-label">
+                LDA → TextRank → LLaMA
+            </div>
+
+            <p class="summary-text" id="summary-normal-lda">
+                Generated LDA summary will appear here.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>K-Means + LDA</h3>
+
+            <div class="pipeline">
+                K-Means → LDA → Summary
+            </div>
+
+            <p class="summary-text" id="summary-kmeans-lda">
+                Generated hybrid summary will appear here.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>DBSCAN + LDA</h3>
+
+            <div class="pipeline">
+                DBSCAN → LDA → Summary
+            </div>
+
+            <p class="summary-text" id="summary-dbscan-lda">
+                Generated hybrid summary will appear here.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     DETAILS TAB
+===================================================== -->
+
+<div id="details" class="tab-content">
+
+
+    <div class="detail-card">
+
+        <h3>User Query</h3>
+
+        <div class="detail-content" id="detail-user-query">
+            Query information will appear here.
+        </div>
+
+    </div>
+
+
+    <div class="detail-card">
+
+        <h3>Retrieved Articles</h3>
+
+        <div class="detail-content" id="detail-retrieved-articles">
+            Retrieved article information will appear here.
+        </div>
+
+    </div>
+
+
+    <div class="detail-card">
+
+        <h3>LDA Discovered Topics</h3>
+
+        <div class="detail-content" id="detail-lda-topics">
+            LDA topics will appear here.
+        </div>
+
+    </div>
+
+
+    <div class="detail-card">
+
+        <h3>Dominant Topic</h3>
+
+        <div class="detail-content" id="detail-dominant-topic">
+            Dominant topic will appear here.
+        </div>
+
+    </div>
+
+
+    <div class="detail-card">
+
+        <h3>Filtered Sentences</h3>
+
+        <div class="detail-content" id="detail-filtered-sentences">
+            Topic-filtered sentences will appear here.
+        </div>
+
+    </div>
+
+
+    <div class="detail-card">
+
+        <h3>TextRank Selected Sentences</h3>
+
+        <div class="detail-content" id="detail-textrank-sentences">
+            TextRank results will appear here.
+        </div>
+
+    </div>
+
+
+    <div class="detail-card">
+
+        <h3>Reference Summary</h3>
+
+        <div class="detail-content" id="detail-reference-summary">
+            Reference summary will appear here.
+        </div>
+
+    </div>
+
+
+</div>
+
+
+
+<!-- =====================================================
+     VISUALIZATION TAB
+===================================================== -->
+
+<div id="visualization" class="tab-content">
+
+    <div class="visual-grid">
+
+
+        <div class="visual-card">
+
+            <h3>Generated Summary WordCloud</h3>
+
+            <div class="visual-placeholder" id="visual-wordcloud">
+                WordCloud
+            </div>
+
+        </div>
+
+
+        <div class="visual-card">
+
+            <h3>Dominant Topic Keywords</h3>
+
+            <div class="visual-placeholder" id="visual-keywords">
+                Topic WordCloud
+            </div>
+
+        </div>
+
+
+        <div class="visual-card">
+
+            <h3>Topic Probability Distribution</h3>
+
+            <div class="visual-placeholder" id="visual-topic-dist">
+                Topic Distribution
+            </div>
+
+        </div>
+
+
+        <div class="visual-card">
+
+            <h3>TextRank Sentence Importance</h3>
+
+            <div class="visual-placeholder" id="visual-textrank">
+                TextRank Visualization
+            </div>
+
+        </div>
+
+
+        <div class="visual-card">
+
+            <h3>ROUGE Comparison</h3>
+
+            <div class="visual-placeholder" id="visual-rouge">
+                ROUGE Visualization
+            </div>
+
+        </div>
+
+
+        <div class="visual-card">
+
+            <h3>Complete Evaluation Metrics</h3>
+
+            <div class="visual-placeholder" id="visual-eval-metrics">
+                Evaluation Visualization
+            </div>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     EVALUATION TAB
+===================================================== -->
+
+<div id="evaluation" class="tab-content">
+
+    <div class="table-container">
+
+        <table id="evaluation-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Metric</th>
+
+                    <th>K-Means</th>
+
+                    <th>DBSCAN</th>
+
+                    <th>Normal LDA</th>
+
+                    <th>K-Means + LDA</th>
+
+                    <th>DBSCAN + LDA</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <tr data-metric="rouge1">
+                    <td>ROUGE-1</td>
+                    <td class="val-kmeans">—</td>
+                    <td class="val-dbscan">—</td>
+                    <td class="val-normal_lda">—</td>
+                    <td class="val-kmeans_lda">—</td>
+                    <td class="val-dbscan_lda">—</td>
+                </tr>
+
+                <tr data-metric="rouge2">
+                    <td>ROUGE-2</td>
+                    <td class="val-kmeans">—</td>
+                    <td class="val-dbscan">—</td>
+                    <td class="val-normal_lda">—</td>
+                    <td class="val-kmeans_lda">—</td>
+                    <td class="val-dbscan_lda">—</td>
+                </tr>
+
+                <tr data-metric="rougeL">
+                    <td>ROUGE-L</td>
+                    <td class="val-kmeans">—</td>
+                    <td class="val-dbscan">—</td>
+                    <td class="val-normal_lda">—</td>
+                    <td class="val-kmeans_lda">—</td>
+                    <td class="val-dbscan_lda">—</td>
+                </tr>
+
+                <tr data-metric="cosine_similarity">
+                    <td>Cosine Similarity</td>
+                    <td class="val-kmeans">—</td>
+                    <td class="val-dbscan">—</td>
+                    <td class="val-normal_lda">—</td>
+                    <td class="val-kmeans_lda">—</td>
+                    <td class="val-dbscan_lda">—</td>
+                </tr>
+
+                <tr data-metric="precision">
+                    <td>Precision</td>
+                    <td class="val-kmeans">—</td>
+                    <td class="val-dbscan">—</td>
+                    <td class="val-normal_lda">—</td>
+                    <td class="val-kmeans_lda">—</td>
+                    <td class="val-dbscan_lda">—</td>
+                </tr>
+
+                <tr data-metric="recall">
+                    <td>Recall</td>
+                    <td class="val-kmeans">—</td>
+                    <td class="val-dbscan">—</td>
+                    <td class="val-normal_lda">—</td>
+                    <td class="val-kmeans_lda">—</td>
+                    <td class="val-dbscan_lda">—</td>
+                </tr>
+
+                <tr data-metric="f1">
+                    <td>F1 Score</td>
+                    <td class="val-kmeans">—</td>
+                    <td class="val-dbscan">—</td>
+                    <td class="val-normal_lda">—</td>
+                    <td class="val-kmeans_lda">—</td>
+                    <td class="val-dbscan_lda">—</td>
+                </tr>
+
+                <tr data-metric="rms_error">
+                    <td>RMS Error</td>
+                    <td class="val-kmeans">—</td>
+                    <td class="val-dbscan">—</td>
+                    <td class="val-normal_lda">—</td>
+                    <td class="val-kmeans_lda">—</td>
+                    <td class="val-dbscan_lda">—</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     MODEL COMPARISON TAB
+===================================================== -->
+
+<div id="comparison" class="tab-content">
+
+
+    <!-- INTRO -->
+
+    <div class="comparison-intro">
+
+        <h1>
+            Model Comparison
+        </h1>
+
+        <p>
+            This section presents the five approaches used in the
+            summarization system and their comparison using a fixed
+            collection of articles.
+        </p>
+
+        <div class="fixed-dataset">
+            📚 Fixed Dataset
+        </div>
+
+    </div>
+
+
+
+    <!-- MODELS -->
+
+    <div class="model-grid">
+
+
+        <div class="model-card">
+
+            <h3>K-Means</h3>
+
+            <p>
+                Groups similar articles using K-Means clustering
+                before generating the summary.
+            </p>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <h3>DBSCAN</h3>
+
+            <p>
+                Groups articles based on density and identifies
+                clusters and possible noise.
+            </p>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <h3>Normal LDA</h3>
+
+            <p>
+                Uses Latent Dirichlet Allocation to identify
+                topics within the retrieved articles.
+            </p>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <h3>K-Means + LDA</h3>
+
+            <p>
+                Uses K-Means clustering followed by LDA topic
+                modelling for summarization.
+            </p>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <h3>DBSCAN + LDA</h3>
+
+            <p>
+                Uses DBSCAN clustering followed by LDA topic
+                modelling for summarization.
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+
+    
+    <!-- =================================================
+         COMPARISON VISUALIZATIONS
+    ================================================= -->
+
+    <div class="section-title">
+
+        <h2>
+            📊 Comparison Visualizations
+        </h2>
+
+        <p>
+            Visual comparison of the five summarization approaches.
+        </p>
+
+    </div>
+
+
+    <div class="comparison-visual-grid">
+
+
+        <!-- 1 -->
+
+        <div class="comparison-visual">
+
+            <h3>ROUGE-1 Score Comparison</h3>
+
+            <p>
+                Comparison of ROUGE-1 scores across the five approaches.
+            </p>
+
+            <div class="visual-image-box">
+                Add ROUGE-1 visualization here
+            </div>
+
+        </div>
+
+
+        <!-- 2 -->
+
+        <div class="comparison-visual">
+
+            <h3>ROUGE-2 Score Comparison</h3>
+
+            <p>
+                Comparison of ROUGE-2 scores across the five approaches.
+            </p>
+
+            <div class="visual-image-box">
+                Add ROUGE-2 visualization here
+            </div>
+
+        </div>
+
+
+        <!-- 3 -->
+
+        <div class="comparison-visual">
+
+            <h3>ROUGE-L Score Comparison</h3>
+
+            <p>
+                Comparison of ROUGE-L scores across the five approaches.
+            </p>
+
+            <div class="visual-image-box">
+                Add ROUGE-L visualization here
+            </div>
+
+        </div>
+
+
+        <!-- 4 -->
+
+        <div class="comparison-visual">
+
+            <h3>Cosine Similarity Comparison</h3>
+
+            <p>
+                Comparison of semantic similarity between summaries.
+            </p>
+
+            <div class="visual-image-box">
+                Add Cosine Similarity visualization here
+            </div>
+
+        </div>
+
+
+        <!-- 5 -->
+
+        <div class="comparison-visual">
+
+            <h3>Precision Comparison</h3>
+
+            <p>
+                Comparison of precision values across the approaches.
+            </p>
+
+            <div class="visual-image-box">
+                Add Precision visualization here
+            </div>
+
+        </div>
+
+
+        <!-- 6 -->
+
+        <div class="comparison-visual">
+
+            <h3>Recall Comparison</h3>
+
+            <p>
+                Comparison of recall values across the approaches.
+            </p>
+
+            <div class="visual-image-box">
+                Add Recall visualization here
+            </div>
+
+        </div>
+
+
+        <!-- 7 -->
+
+        <div class="comparison-visual">
+
+            <h3>F1 Score Comparison</h3>
+
+            <p>
+                Comparison of F1 scores across the approaches.
+            </p>
+
+            <div class="visual-image-box">
+                Add F1 Score visualization here
+            </div>
+
+        </div>
+
+
+        <!-- 8 -->
+
+        <div class="comparison-visual">
+
+            <h3>RMS Error Comparison</h3>
+
+            <p>
+                Comparison of RMS error values across the approaches.
+            </p>
+
+            <div class="visual-image-box">
+                Add RMS Error visualization here
+            </div>
+
+        </div>
+
+
+        <!-- 9 -->
+
+        <div class="comparison-visual">
+
+            <h3>Summary Length Comparison</h3>
+
+            <p>
+                Comparison of average summary lengths.
+            </p>
+
+            <div class="visual-image-box">
+                Add Summary Length visualization here
+            </div>
+
+        </div>
+
+
+        <!-- 10 -->
+
+        <div class="comparison-visual">
+
+            <h3>Overall Model Comparison</h3>
+
+            <p>
+                Overall visualization comparing the five approaches.
+            </p>
+
+            <div class="visual-image-box">
+                Add Overall Comparison visualization here
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- NOTE -->
+
+    <div class="comparison-note">
+
+        <strong>Note:</strong>
+
+        This Model Comparison section is a fixed informational
+        section. The  articles and comparison visualizations are
+        displayed as static content and are independent of the
+        query generation process.
+
+    </div>
+
+
+</div>
+
+
+</div>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    AI News Summarization System
+
+</footer>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+let selectedModel = "LLaMA";
+const API_BASE = (window.VITE_API_BASE_URL) || (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1" ? "http://127.0.0.1:8000" : "");
+
+
+
+function selectModel(modelName, btnElement) {
+    selectedModel = modelName;
+    const buttons = document.querySelectorAll(".model-btn");
+    buttons.forEach(b => b.classList.remove("active"));
+    btnElement.classList.add("active");
+
+    const ldaPipelineLabel = document.getElementById("lda-pipeline-label");
+    if (ldaPipelineLabel) {
+        ldaPipelineLabel.textContent = `LDA → TextRank → ${selectedModel}`;
+    }
+
+    const input = document.getElementById("queryInput");
+    if (input && input.value.trim() !== "") {
+        generateSummaries();
+    }
+}
+
+
+function openTab(tabName, button) {
+
+    /* Hide all tabs */
+    const tabs = document.querySelectorAll(".tab-content");
+    tabs.forEach(function(tab) {
+        tab.classList.remove("active");
+    });
+
+    /* Remove active state */
+    const buttons = document.querySelectorAll(".tab-btn");
+    buttons.forEach(function(btn) {
+        btn.classList.remove("active");
+    });
+
+    /* Show selected tab */
+    document.getElementById(tabName).classList.add("active");
+    button.classList.add("active");
+
+}
+
+async function generateSummaries() {
+    const input = document.getElementById("queryInput");
+    const queryText = input ? input.value.trim() : "";
+    
+    if (!queryText) {
+        alert("Please enter a valid query.");
+        return;
+    }
+
+    const btn = document.getElementById("generateBtn");
+    btn.disabled = true;
+    btn.textContent = "Generating...";
+
+    // Set loading state in summaries tab
+    document.getElementById("summary-kmeans").textContent = "Generating summary with K-Means pipeline...";
+    document.getElementById("summary-dbscan").textContent = "Generating summary with DBSCAN pipeline...";
+    document.getElementById("summary-normal-lda").textContent = "Generating summary with LDA pipeline...";
+    document.getElementById("summary-kmeans-lda").textContent = "Generating summary with K-Means + LDA pipeline...";
+    document.getElementById("summary-dbscan-lda").textContent = "Generating summary with DBSCAN + LDA pipeline...";
+
+    try {
+        const response = await fetch(`${API_BASE}/api/generate`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ query: queryText, model: selectedModel })
+        });
+
+        if (!response.ok) {
+            throw new Error(`Server returned error status ${response.status}`);
+        }
+
+        const data = await response.json();
+        updateUI(data);
+
+    } catch (err) {
+        console.error("Error generating summaries:", err);
+        alert("Failed to connect to the backend server. Make sure the backend API is running on http://127.0.0.1:8000");
+    } finally {
+        btn.disabled = false;
+        btn.textContent = "Generate";
+    }
+}
+
+function updateUI(data) {
+    // 1. Update Summaries
+    if (data.summaries) {
+        document.getElementById("summary-kmeans").textContent = data.summaries.kmeans || "N/A";
+        document.getElementById("summary-dbscan").textContent = data.summaries.dbscan || "N/A";
+        document.getElementById("summary-normal-lda").textContent = data.summaries.normal_lda || "N/A";
+        document.getElementById("summary-kmeans-lda").textContent = data.summaries.kmeans_lda || "N/A";
+        document.getElementById("summary-dbscan-lda").textContent = data.summaries.dbscan_lda || "N/A";
+    }
+
+    // 2. Update Details Tab
+    if (data.details) {
+        document.getElementById("detail-user-query").textContent = data.details.user_query || data.query;
+        
+        // Retrieved articles
+        if (data.details.retrieved_articles && data.details.retrieved_articles.length > 0) {
+            const articlesHtml = data.details.retrieved_articles.map(art => 
+                `<div style="margin-bottom: 10px; border-bottom: 1px solid #e5e7eb; padding-bottom: 8px;">
+                    <strong>${art.title}</strong>
+                    <p style="margin-top: 4px; font-size: 13px;">${art.snippet}</p>
+                </div>`
+            ).join("");
+            document.getElementById("detail-retrieved-articles").innerHTML = articlesHtml;
+        } else {
+            document.getElementById("detail-retrieved-articles").textContent = "No retrieved articles data.";
+        }
+
+        // LDA Topics
+        if (data.details.lda_topics) {
+            document.getElementById("detail-lda-topics").innerHTML = data.details.lda_topics.map(t => `<div style="margin-bottom: 4px;">• ${t}</div>`).join("");
+        }
+
+        // Dominant Topic
+        document.getElementById("detail-dominant-topic").textContent = `${data.details.dominant_topic} (Keywords: ${data.details.dominant_keywords ? data.details.dominant_keywords.join(", ") : "N/A"})`;
+
+        // Filtered Sentences
+        if (data.details.filtered_sentences) {
+            document.getElementById("detail-filtered-sentences").innerHTML = data.details.filtered_sentences.map(s => `<div style="margin-bottom: 6px;">• ${s}</div>`).join("");
+        }
+
+        // TextRank Sentences
+        if (data.details.textrank_sentences) {
+            document.getElementById("detail-textrank-sentences").innerHTML = data.details.textrank_sentences.map(s => `<div style="margin-bottom: 6px;">• ${s}</div>`).join("");
+        }
+
+        // Reference Summary
+        document.getElementById("detail-reference-summary").textContent = data.details.reference_summary || "N/A";
+    }
+
+    // 3. Update Visualizations Tab
+    if (data.visualization) {
+        // WordCloud
+        if (data.visualization.wordcloud_freqs) {
+            const wordEntries = Object.entries(data.visualization.wordcloud_freqs);
+            const wordcloudHtml = `<div class="wordcloud-container">` + wordEntries.map(([word, freq]) => 
+                `<span class="wordcloud-tag" style="font-size: ${Math.min(22, 12 + freq * 2)}px;">${word} (${freq})</span>`
+            ).join("") + `</div>`;
+            document.getElementById("visual-wordcloud").innerHTML = wordcloudHtml;
+        }
+
+        // Keywords
+        if (data.visualization.dominant_keywords) {
+            const kwHtml = `<div class="wordcloud-container">` + data.visualization.dominant_keywords.map(kw => 
+                `<span class="wordcloud-tag" style="font-size: 14px; background: #172033; color: white;">${kw}</span>`
+            ).join("") + `</div>`;
+            document.getElementById("visual-keywords").innerHTML = kwHtml;
+        }
+
+        // Topic Distribution
+        if (data.visualization.topic_distribution) {
+            const distHtml = `<div class="visual-bar-container">` + data.visualization.topic_distribution.map(item => 
+                `<div class="visual-bar-item">
+                    <span class="visual-bar-label">${item.topic}</span>
+                    <div class="visual-bar-track"><div class="visual-bar-fill" style="width: ${Math.round(item.probability * 100)}%;"></div></div>
+                    <span class="visual-bar-val">${(item.probability * 100).toFixed(1)}%</span>
+                </div>`
+            ).join("") + `</div>`;
+            document.getElementById("visual-topic-dist").innerHTML = distHtml;
+        }
+
+        // TextRank Importance
+        if (data.visualization.textrank_scores) {
+            const trHtml = `<div class="visual-bar-container">` + data.visualization.textrank_scores.map((item, i) => 
+                `<div class="visual-bar-item">
+                    <span class="visual-bar-label">Sent ${i+1}</span>
+                    <div class="visual-bar-track"><div class="visual-bar-fill" style="width: ${Math.min(100, Math.round(item.score * 500))}%;"></div></div>
+                    <span class="visual-bar-val">${item.score.toFixed(4)}</span>
+                </div>`
+            ).join("") + `</div>`;
+            document.getElementById("visual-textrank").innerHTML = trHtml;
+        }
+
+        // ROUGE Comparison
+        if (data.visualization.rouge_comparison) {
+            const rougeEntries = Object.entries(data.visualization.rouge_comparison);
+            const rougeHtml = `<div class="visual-bar-container">` + rougeEntries.map(([model, score]) => 
+                `<div class="visual-bar-item">
+                    <span class="visual-bar-label">${model.toUpperCase()}</span>
+                    <div class="visual-bar-track"><div class="visual-bar-fill" style="width: ${Math.round(score * 100)}%;"></div></div>
+                    <span class="visual-bar-val">${(score * 100).toFixed(1)}%</span>
+                </div>`
+            ).join("") + `</div>`;
+            document.getElementById("visual-rouge").innerHTML = rougeHtml;
+        }
+
+        // Complete Evaluation Metrics overview
+        if (data.evaluations) {
+            const evalOverviewHtml = `<div class="visual-bar-container">` + Object.entries(data.evaluations).map(([modelKey, m]) => 
+                `<div class="visual-bar-item">
+                    <span class="visual-bar-label">${modelKey.toUpperCase()}</span>
+                    <div class="visual-bar-track"><div class="visual-bar-fill" style="width: ${Math.round((m.cosine_similarity || 0) * 100)}%;"></div></div>
+                    <span class="visual-bar-val">Cos: ${(m.cosine_similarity || 0).toFixed(2)}</span>
+                </div>`
+            ).join("") + `</div>`;
+            document.getElementById("visual-eval-metrics").innerHTML = evalOverviewHtml;
+        }
+    }
+
+    // 4. Update Evaluation Table
+    if (data.evaluations) {
+        const models = ["kmeans", "dbscan", "normal_lda", "kmeans_lda", "dbscan_lda"];
+        const rows = document.querySelectorAll("#evaluation-table tbody tr");
+        
+        rows.forEach(row => {
+            const metricKey = row.getAttribute("data-metric");
+            if (!metricKey) return;
+
+            models.forEach(modelKey => {
+                const cell = row.querySelector(`.val-${modelKey}`);
+                if (cell && data.evaluations[modelKey]) {
+                    const evalObj = data.evaluations[modelKey];
+                    let val = "—";
+                    if (metricKey === "rouge1") val = evalObj.rouge1 ? evalObj.rouge1.f1 : "—";
+                    else if (metricKey === "rouge2") val = evalObj.rouge2 ? evalObj.rouge2.f1 : "—";
+                    else if (metricKey === "rougeL") val = evalObj.rougeL ? evalObj.rougeL.f1 : "—";
+                    else if (metricKey in evalObj) val = evalObj[metricKey];
+                    
+                    cell.textContent = typeof val === "number" ? val.toFixed(4) : val;
+                }
+            });
+        });
+    }
+}
+
+// Enable enter key search in query input
+document.addEventListener("DOMContentLoaded", () => {
+    const input = document.getElementById("queryInput");
+    if (input) {
+        input.addEventListener("keyup", (e) => {
+            if (e.key === "Enter") {
+                generateSummaries();
+            }
+        });
+    }
+});
+
+</script>
+
+
+</body>
+
+</html>

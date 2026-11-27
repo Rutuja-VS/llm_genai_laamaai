@@ -1,0 +1,75 @@
+USER QUERY
+================================================================================
+Crime, law enforcement, and public safety
+
+INPUT NORMAL LDA SUMMARY
+================================================================================
+A report by HM Inspectorate of Constabulary has said police are increasingly staying at their desks
+and asking victims of crime to investigate offences themselves - even by looking for fingerprints or
+CCTV, while lancashire Police now no longer deploys Crime Scene Investigation (CSI) resources to
+routine vehicle crime and routine criminal damage. The National Law Enforcement Officers Memorial
+Fund and Concerns of Police Survivors. The police say the approach supports 'meeting the challenges
+presented by shrinking budgets' but say they know people ‘wish to report incidents and crime in a
+way that suits them such as online or over the telephone.', while thames Valley Police, which is
+responsible for the PM's Witney constituency, has been the victim of 90 crimes over the past three
+years (file photo) David Cameron's local police force is the most. 'The police have been given
+powers and resources to investigate crime by the public, and there should be no expectation on the
+part of the police that an inversion of that responsibility is acceptable.’ if ‘properly carried
+out’, investigations by an officer at his or her desk can be a ‘cost-effective’ way of dealing with
+a report of a crime.
+
+LDA DISCOVERED TOPICS
+================================================================================
+
+Topic 1:
+Keywords: say, way, report, supports, shrinking, telephone, suits, know, people, online
+
+Topic 2:
+Keywords: crime, police, routine, investigate, resources, report, deploys, said, scene, inspectorate
+
+Topic 3:
+Keywords: survivors, memorial, law, officers, national, fund, concerns, enforcement, police, way
+
+Topic 4:
+Keywords: police, years, valley, witney, thames, responsible, david, local, cameron, 90
+
+Topic 5:
+Keywords: survivors, memorial, law, officers, national, fund, concerns, enforcement, police, way
+
+
+DETECTED TOPIC
+================================================================================
+Topic 2
+
+GENAI GENERATED SUMMARY
+================================================================================
+A report by HM Inspectorate of Constabulary states that police forces are increasingly remaining at
+their desks and instructing crime victims to investigate offenses themselves, which includes
+searching for fingerprints or closed-circuit television (CCTV) footage. Specifically, Lancashire
+Police has discontinued the deployment of Crime Scene Investigation (CSI) resources to routine
+vehicle crime and routine criminal damage.   Law enforcement agencies attribute this shifting
+approach to the necessity of meeting challenges posed by shrinking budgets, while also noting their
+belief that people wish to report crimes and incidents through convenient methods such as online
+platforms or over the telephone.   Additionally, Thames Valley Police—which is responsible for Prime
+Minister David Cameron’s Witney constituency—has experienced 90 crimes over the past three years,
+making it David Cameron's local police force the most victimized among the mentioned contexts.
+Regarding the practice of self-investigation, the report emphasizes that while desk-bound officer
+investigations can represent a cost-effective method for handling crime reports when properly
+executed, there should be no expectation that the public will accept an inversion of responsibility.
+The public has been provided powers and resources for other purposes, and the core duty of
+investigating crime rests with the police.
+
+EVALUATION
+================================================================================
+ROUGE-1 Precision : 0.6866
+ROUGE-1 Recall : 0.6970
+ROUGE-1 F1 : 0.6917
+ROUGE-2 Precision : 0.3650
+ROUGE-2 Recall : 0.3706
+ROUGE-2 F1 : 0.3678
+ROUGE-L Precision : 0.4925
+ROUGE-L Recall : 0.5000
+ROUGE-L F1 : 0.4962
+Weighted Rouge Score : 0.5186
+Cosine Similarity : 0.9359
+RMS Error : 0.0183

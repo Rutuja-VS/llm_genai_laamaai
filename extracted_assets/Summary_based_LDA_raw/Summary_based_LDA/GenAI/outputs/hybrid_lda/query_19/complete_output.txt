@@ -1,0 +1,80 @@
+USER QUERY
+================================================================================
+Immigration policy and border developments
+
+INPUT NORMAL LDA SUMMARY
+================================================================================
+The thousands of immigrant children pouring across the nation's southern border from Central America
+braved predators and harsh elements only to arrive in the United States and walk right into one of
+the most toxic issues in Washington, while the Pentagon and the Department of Health and Human
+Services sent a team earlier this week to assess Border Patrol efforts in the Rio Grande Valley, the
+official said, where tens of thousands of children have poured into the United States this year. As
+he said in the debate, "I do not believe that the people of the United States are going to take
+people who have been here a quarter century, who have children and grandchildren, who are members of
+the community, who may have done something 25 years ago, separate them from their families, and
+expel them.". In legal briefs and public speeches, they've argued against racial profiling they said
+would be fostered by U.S. state immigration laws and called for changes in federal laws to bring
+millions of undocumented immigrants out of the shadows, while previously, Perry has said he
+"readily" welcomes any federal emergency funds, but also has asked that Texas be reimbursed for more
+than $500 million the state has spent on border security over the past decade. "The recent surge of
+children and teenagers from Central America showing up at our southern border is an administration-
+made disaster and now President Obama is calling in (the Federal Emergency Management Agency) to
+mitigate the damage," Goodlatte said statement on the decision to create a group comprised of
+government agencies to address the issue.
+
+LDA DISCOVERED TOPICS
+================================================================================
+
+Topic 1:
+Keywords: people, children, united, states, separate, years, ago, 25, believe, quarter
+
+Topic 2:
+Keywords: said, border, thousands, state, laws, united, states, children, federal, year
+
+Topic 3:
+Keywords: said, children, emergency, states, united, southern, america, central, federal, border
+
+Topic 4:
+Keywords: said, children, emergency, states, united, southern, america, central, federal, border
+
+Topic 5:
+Keywords: emergency, southern, central, america, federal, children, recent, showing, statement, goodlatte
+
+
+DETECTED TOPIC
+================================================================================
+Topic 2
+
+GENAI GENERATED SUMMARY
+================================================================================
+Thousands of immigrant children and teenagers from Central America are arriving across the nation's
+southern border, braving predators and harsh elements to enter the United States. This surge has
+created a toxic issue in Washington and is described as an "administration-made disaster" by critics
+like Goodlatte.   In response, the Pentagon and the Department of Health and Human Services sent a
+team to assess Border Patrol efforts in the Rio Grande Valley, where tens of thousands of children
+have arrived this year. Additionally, President Obama called in the Federal Emergency Management
+Agency (FEMA) to help mitigate the damage, leading to the creation of a group comprised of various
+government agencies to address the crisis.  The border situation intersects with broader immigration
+debates. Discussing long-term residents, one official noted during a debate that the American people
+will not support expelling or separating families who have lived in the country for a quarter
+century, have children and grandchildren, and are community members. Meanwhile, in legal briefs and
+public speeches, advocates have argued against racial profiling fostered by state immigration laws
+and called for federal law changes to bring millions of undocumented immigrants out of the shadows.
+Furthermore, regarding state expenses, Perry has stated he readily welcomes federal emergency funds
+while asking that Texas be reimbursed for more than $500 million spent on border security over the
+past decade.
+
+EVALUATION
+================================================================================
+ROUGE-1 Precision : 0.8246
+ROUGE-1 Recall : 0.6963
+ROUGE-1 F1 : 0.7550
+ROUGE-2 Precision : 0.5463
+ROUGE-2 Recall : 0.4610
+ROUGE-2 F1 : 0.5000
+ROUGE-L Precision : 0.5614
+ROUGE-L Recall : 0.4741
+ROUGE-L F1 : 0.5141
+Weighted Rouge Score : 0.5897
+Cosine Similarity : 0.8801
+RMS Error : 0.0250

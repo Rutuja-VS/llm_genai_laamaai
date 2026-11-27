@@ -1,0 +1,73 @@
+USER QUERY
+================================================================================
+Artificial intelligence and recent technology developments
+
+INPUT NORMAL LDA SUMMARY
+================================================================================
+Robots were taught to cook as part of an impressive use of artificial intelligence called 'deep
+learning' Tutorials, while ‘We can already see evidence of machine learning and machine intelligence
+in existing Google products like Google Now, the search function that forms part of Google+ Photos
+and Google’s self-driving car project,’ explained Andrew Sheehy from Generator Research.
+Unfortunately, that is increasingly probable.’ Musk's tweets follows a similar comment in June in
+which the Tesla-founder said believes that a horrific ‘Terminator-like’ scenario could be created
+from research into artificial intelligence. Within this narrow sphere, Deep Blue exhibited signs of
+intelligence, but it was not conscious.’ To become conscious, Sheehy said systems would need to be
+able to look at the rules the humans had programmed, to identify. We recently launched the Allen
+Institute for Artificial Intelligence (AI2) in Seattle to carry out basic research in the area of
+machine reading and understanding of text, which will enable the broader community to pursue the
+above innovations.
+
+LDA DISCOVERED TOPICS
+================================================================================
+
+Topic 1:
+Keywords: google, intelligence, machine, learning, like, research, artificial, self, use, tutorials
+
+Topic 2:
+Keywords: conscious, said, sheehy, deep, signs, systems, humans, programmed, look, identify
+
+Topic 3:
+Keywords: intelligence, said, artificial, research, sheehy, deep, machine, musk, june, unfortunately
+
+Topic 4:
+Keywords: artificial, research, carry, broader, text, understanding, recently, innovations, institute, pursue
+
+Topic 5:
+Keywords: intelligence, said, artificial, research, sheehy, deep, machine, musk, june, unfortunately
+
+
+DETECTED TOPIC
+================================================================================
+Topic 1
+
+GENAI GENERATED SUMMARY
+================================================================================
+Artificial intelligence and machine learning are increasingly evident in current technology, such as
+Google’s self-driving car project, the search function in Google+ Photos, and Google Now, as noted
+by Andrew Sheehy of Generator Research. In related developments, robots have been taught to cook
+using an advanced application of artificial intelligence known as "deep learning."   Despite these
+technological advancements, experts have raised concerns about the potential dangers of AI research.
+Tesla founder Elon Musk posted tweets warning that a horrific "Terminator-like" scenario could
+emerge from artificial intelligence, echoing similar comments he made in June.   Regarding the
+nature of machine intelligence, Sheehy compared it to historical milestones like IBM's Deep Blue. He
+noted that while Deep Blue displayed signs of intelligence within a narrow sphere, it lacked
+consciousness. To achieve true consciousness, Sheehy explained that systems would need the ability
+to examine and identify the rules originally programmed by humans.   To further progress in the
+field, the Allen Institute for Artificial Intelligence (AI2) was recently launched in Seattle. The
+institute aims to conduct basic research focused on machine reading and the understanding of text,
+which will allow the broader community to pursue further innovations in artificial intelligence.
+
+EVALUATION
+================================================================================
+ROUGE-1 Precision : 0.6231
+ROUGE-1 Recall : 0.7337
+ROUGE-1 F1 : 0.6739
+ROUGE-2 Precision : 0.3081
+ROUGE-2 Recall : 0.3631
+ROUGE-2 F1 : 0.3333
+ROUGE-L Precision : 0.3668
+ROUGE-L Recall : 0.4320
+ROUGE-L F1 : 0.3967
+Weighted Rouge Score : 0.4680
+Cosine Similarity : 0.9160
+RMS Error : 0.0209

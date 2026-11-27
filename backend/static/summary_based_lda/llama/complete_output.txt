@@ -1,0 +1,121 @@
+USER QUERY
+================================================================================
+us elections
+
+LDA DISCOVERED TOPICS
+================================================================================
+
+Topic 1:
+Keywords: election, votes, november, party, president, day, republican, electoral, candidate, just
+
+Topic 2:
+Keywords: election, said, turnout, votes, republicans, 2004, voter, presidential, electoral, voters
+
+Topic 3:
+Keywords: election, elections, vote, results, lopez, obrador, day, political, midterm, politics
+
+Topic 4:
+Keywords: voting, states, voters, going, percent, obama, democrats, work, ohio, cleveland
+
+Topic 5:
+Keywords: obama, vote, president, state, voters, house, party, democratic, gop, mexico
+
+
+DETECTED TOPIC
+================================================================================
+Topic 5
+
+GENERATED SUMMARY
+================================================================================
+Barack Obama’s 2012 re‑election effort was built on a sophisticated, ground‑level operation that
+pushed voter registration, early‑ballot turnout and a relentless get‑out‑the‑vote push, especially
+in swing states. Internal PurplePoll data showed the president edging independents in “purple”
+states by a single point (45 % to 44 %), while likely‑voter surveys placed him at 47‑48 %; the
+analysis warned that some polls, such as a Marist survey in Ohio, were heavily Democratic‑skewed and
+that final public‑opinion and exit polls might understate the Republican share.    The campaign’s
+advantage—four years of organization, deep resources and a cadre of social‑media strategists—was
+expected to offset a waning enthusiasm among its base, though observers cautioned that turnout
+predictions still rested on uncertain voter behavior. Meanwhile, Republicans were grappling with
+local setbacks, notably the special election in Florida’s 13th congressional district where Democrat
+Alex Sink’s potential win would break a decades‑long GOP hold and fuel debate over midterm strategy.
+The party also framed the 2012 midterms as a referendum on the Affordable Care Act and eyed the Iowa
+Republican primary as a bellwether for its chances against Democrat Bruce Braley.    On the national
+stage, Democrats touted a superior voter‑identification system that could mobilize early voters,
+while Republicans targeted tight contests in Ohio, Florida, Virginia, Nevada, Colorado,
+New Hampshire and Iowa. The Electoral College’s quirks—state‑by‑state allocation, the possibility of
+a House‑decided tie, and a separate Senate vote for the vice president—added strategic complexity,
+especially for GOP planners who viewed Ohio as essential for any viable 2016 map.    Finally, Senate
+Democrats faced the uphill task of defending seats in traditionally red states such as Alaska,
+Arkansas, Montana, New Hampshire and Louisiana, underscoring the broader challenge of maintaining a
+Democratic foothold amid a shifting ideological landscape.
+
+REFERENCE SUMMARY
+================================================================================
+Report: About 127 million votes cast, shattering 2004 record . Turnout percentage about 61 percent,
+compared with 1960's 67 percent . Early voting tracker: 31.7 million voted early in at least 30
+early voting states . Another expert's estimate projects nearly 131 million Americans voted . David
+Frum: Tuesday's vote is subject to all manner of disputes between parties . He says U.S. voting
+system is locally controlled, gives too much power to politicians . Other democracies establish
+national standards and enforce them equally, he says . Frum: After dispute over 2000 election,
+reforms were promised but haven't materialized . Rosario Dawson: Today is National Voter
+Registration Day, making it easy to register . Dawson: Voters on November 5 will have many crucial
+races and initiatives to decide . So much is on the line, she says, we owe it to our communities to
+vote . Thousands of voter registration events are planned nationwide . Alex Castellanos says it
+takes some guesswork to predict outcome of such a close election . He says several factors make Mitt
+Romney more likely to win . Romney has made progress in reducing gender gap and may have an edge
+with independents . Castellanos: Obama hasn't cracked 50% barrier, and his 2008 win looks unlikely
+to repeat . Find out why a set of tax cuts is at the top of the congressional agenda . Chew over a
+report on a decline in healthy eating habits . Consider why some Americans are seeking employment
+opportunities overseas . Use the Daily Discussion to help students understand today's featured news
+stories . The special election for Florida's 13th district is Tuesday and the GOP predicts defeat .
+Republicans at CPAC had little to say to women, minority and young voters . Chris Christie is to
+focus on his anti-abortion message . Christie and Bobby Jindal have little to say to each other .
+The midterm elections are just seven months away . Obamacare numbers, primaries in a number of
+states will influence those elections . Summer Supreme Court ruling on Obamacare contraception
+mandate also closely watched . Fundraising figures and jobs numbers will also factor in midterms .
+As much as 30% of the vote could come from early balloting . Obama's next attorney general could be
+an LGBT trailblazer . Carly Fiorina thinking about a 2016 GOP presidential bid . Proposal would
+change winner-take-all system for electoral votes in 2008 race . Strategists: Formula based on
+congressional districts would help GOP win votes . Republicans say idea aims to attract presidential
+campaigns to California . Democrats accuse initiative's supporters of trying to grab their votes .
+Low turnout in congressional elections can bring surprises . Public distaste for Congress could mean
+fewer voters in November . CNN's Holland: Beware of aggregate polls . "All politics is local," as
+former House Speaker Tip O'Neill said . The likelihood that Obama and Romney each net 269 electoral
+votes is not so far-fetched . A CNN analysis finds eight scenarios that could yield a Electoral
+College tie . In the event of a tie, each state's House delegation casts a single vote for president
+. In 1825, the House awarded the presidency to John Quincy Adams . Paul Sracic: The selection of
+Cleveland to host the GOP convention makes a lot of sense . Ohio has been a key state in
+presidential elections, and every little bit helps, he says . Three counties -- Cuyahoga, Franklin,
+Hamilton -- will likely determine the next president . Authors: Some midterm elections are like
+tidal waves that remix the Washington scene . Democrats had their wave in 2006, Republicans in 2010,
+they say . But radical change in Washington from 2014 election may not happen, they say . Authors:
+Government shutdown isn't likely to change the outcome . Roland Martin says Election Day should be
+changed to the weekend . Weekday voting once made sense, but no longer, Martin says . Goal should be
+to make it easy for as many people to vote as possible, he says . Next president should work with
+Congress to make the switch, he says . Roland Martin says Election Day should be changed to the
+weekend . Weekday voting once made sense, but no longer, Martin says . Goal should be to make it
+easy for as many people to vote as possible, he says . Next president should work with Congress to
+make the switch, he says . Lopez Obrador also challenged the 2006 election results . Calderon was
+not declared president-elect until 2 months after the 2006 election . The presumed president-elect
+says it is time for the country to leave behind political rancor . The political parties will
+supervise, review and watch over the recount, IFE chief says . The official ballot count began
+Wednesday . Preliminary results give victory to PRI's Peña Nieto . NEW: Clinton wins in Ohio, Texas,
+CNN projects . NEW: McCain clinches GOP nomination; Huckabee drops out . NEW: Clinton wins Rhode
+Island; Obama wins Vermont . Republican David Jolly narrowly beat Democrat Alex Sink in a special
+election . Outside groups supporting Jolly poured more money into race than Democrats . Republicans
+feel they have found a winning issue on Obamacare . Nathaniel Persily: With election over, it's easy
+to forget voting snafus that plagued it . Obama alluded to needing to "fix" voting problems in his
+speech Tuesday . There's no national system for elections, so confusion abounds, Persily says .
+Persily: Heroic poll workers struggle with changing rules .
+
+EVALUATION
+================================================================================
+ROUGE-1 : 0.2637
+ROUGE-2 : 0.0373
+ROUGE-L : 0.1048
+Weighted Rouge Score : 0.1353
+Cosine Similarity : 0.5251
+RMS Error : 0.0497
+Precision : 0.3128
+Recall : 0.1451
+F1 Score : 0.1982

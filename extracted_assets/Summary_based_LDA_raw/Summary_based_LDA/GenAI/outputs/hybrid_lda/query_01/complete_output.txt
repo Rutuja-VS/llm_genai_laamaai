@@ -1,0 +1,87 @@
+USER QUERY
+================================================================================
+US elections and political developments
+
+INPUT NORMAL LDA SUMMARY
+================================================================================
+Election night should be interesting, as we'll see if Democrats can somehow defy the historical
+trend of the party of the White House doing poorly in midterms, or whether Republicans lock up
+control of Congress and give President Obama two more years of gridlock as he finishes his term,
+while incumbent Sen. Kay Hagan is a Democrat who voted for President Obama's health care program and
+who has faced a tough challenge from Thom Tillis, a businessman who pushed back the tea party
+candidate in the Republican primary. Add to that this year there are simply more Democratic-held
+Senate seats up for grabs -- with more ranked "toss ups" than Republican-held seats -- and the very
+fact that Democrats still have a shot at holding onto the Senate is, as Vice President Joe Biden
+might say, a BFD, while in each competitive Senate race there's a clear contrast between a
+Democratic candidate -- focused on creating opportunity for the middle class and willing to disagree
+with the party leadership -- and a Republican candidate beholden to the tea party, the Koch brothers
+and a small group of right-wing billionaires who support an agenda that will not enable the middle
+class or working families to prosper. "McDaniel has the best chance of any anti-establishment Senate
+hopeful to knock off an incumbent, and the defeat of Thad Cochran would send shock waves through
+both the national media and the Republican Party," said Stuart Rothenberg, editor and publisher of
+the nonpartisan Rothenberg Political Report, while the Republican civil war would become more
+intense, with the right blaming the party's establishment for crushing more conservative candidates
+in the primaries and the establishment blaming the right for forcing candidates to take positions
+that are politically unpopular. This may be too volatile a year for history to matter, but history
+usually does matter and it suggests a decent to good Republican election, depending on whether those
+close races all break one way or the other - as often happens -or play out in a wild night of state-
+by-state chess.
+
+LDA DISCOVERED TOPICS
+================================================================================
+
+Topic 1:
+Keywords: matter, state, history, year, night, election, suggests, races, play, wild
+
+Topic 2:
+Keywords: republican, incumbent, year, democrats, tea, night, election, president, candidate, party
+
+Topic 3:
+Keywords: republican, incumbent, year, democrats, tea, night, election, president, candidate, party
+
+Topic 4:
+Keywords: president, party, obama, incumbent, tea, democrats, tough, term, years, white
+
+Topic 5:
+Keywords: republican, senate, party, right, establishment, candidate, seats, middle, democratic, held
+
+
+DETECTED TOPIC
+================================================================================
+Topic 5
+
+GENAI GENERATED SUMMARY
+================================================================================
+Election night brings anticipation regarding whether Democrats can defy the historical midterm trend
+where the White House party performs poorly, or if Republicans will secure control of Congress to
+challenge President Obama during his final two years. A prominent example is Democratic incumbent
+Senator Kay Hagan, who voted for President Obama's health care program and faces a tough challenge
+from Republican businessman Thom Tillis, who defeated a tea party candidate in the primary.   More
+Democratic-held Senate seats are up for grabs this year, with a higher number of "toss-ups" compared
+to Republican seats. Maintaining the Senate is described as a significant achievement for Democrats.
+Competitive Senate races feature a distinct contrast: Democratic candidates focus on middle-class
+opportunities while occasionally disagreeing with party leadership, whereas Republican candidates
+are described as beholden to the tea party, the Koch brothers, and right-wing billionaires
+supporting an agenda unfavorable to working families.  Stuart Rothenberg, editor and publisher of
+the nonpartisan Rothenberg Political Report, noted that Chris McDaniel had the best chance among
+anti-establishment Senate hopefuls to defeat an incumbent, warning that a defeat of Thad Cochran
+would send shock waves through the national media and the Republican Party. Such an outcome would
+escalate a Republican civil war, with the right blaming the party establishment and the
+establishment blaming the right for unpopular candidate positions.   While the year's volatility
+might challenge historical trends, history typically favors a decent-to-good Republican election
+outcome, dependent on whether close races break uniformly or unfold unpredictably state by state.
+
+EVALUATION
+================================================================================
+ROUGE-1 Precision : 0.8210
+ROUGE-1 Recall : 0.6063
+ROUGE-1 F1 : 0.6975
+ROUGE-2 Precision : 0.4531
+ROUGE-2 Recall : 0.3343
+ROUGE-2 F1 : 0.3847
+ROUGE-L Precision : 0.6342
+ROUGE-L Recall : 0.4684
+ROUGE-L F1 : 0.5388
+Weighted Rouge Score : 0.5404
+Cosine Similarity : 0.8318
+RMS Error : 0.0296

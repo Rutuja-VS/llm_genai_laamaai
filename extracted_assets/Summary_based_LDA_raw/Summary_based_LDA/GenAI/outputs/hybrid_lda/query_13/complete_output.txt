@@ -1,0 +1,71 @@
+USER QUERY
+================================================================================
+Space exploration and recent space missions
+
+INPUT NORMAL LDA SUMMARY
+================================================================================
+Nasa should focus on a manned mission to Mars, and consider partneting with China on space missions,
+a new review of the human space flight program, while 'The latest NIAC selections include a number
+of exciting concepts for planetary exploration,' said Michael Gazarik, NASA's associate
+administrator for the Space Technology Mission Directorate in Washington. That means Kepler's
+original science mission -- the search for Earth-like planets far beyond our solar system -- is
+over, said Paul Hertz, the head of NASA's astrophysics division. There is a lot of work to do,
+that’s why we need all of the space agencies around the world working together.’ (CNN) -- As crew
+members of the last space shuttle flight hovered over Earth for the final time, they spoke with CNN
+Wednesday about the next frontier in space flight. The request includes $105 million to boost the
+study of asteroids, both to reduce the risk of one hitting Earth and to start planning for a mission
+to "identify, capture, redirect, and sample" a small one.
+
+LDA DISCOVERED TOPICS
+================================================================================
+
+Topic 1:
+Keywords: mission, nasa, space, said, michael, technology, selections, washington, program, planetary
+
+Topic 2:
+Keywords: earth, mission, search, solar, division, astrophysics, planets, hertz, original, kepler
+
+Topic 3:
+Keywords: earth, study, small, start, capture, boost, asteroids, identify, request, million
+
+Topic 4:
+Keywords: earth, mission, search, solar, division, astrophysics, planets, hertz, original, kepler
+
+Topic 5:
+Keywords: space, flight, earth, world, time, shuttle, work, working, agencies, need
+
+
+DETECTED TOPIC
+================================================================================
+Topic 1
+
+GENAI GENERATED SUMMARY
+================================================================================
+A new review of NASA’s human space flight program recommends that the agency focus on a manned
+mission to Mars and consider partnering with China on space missions. According to Michael Gazarik,
+NASA's associate administrator for the Space Technology Mission Directorate in Washington, the
+latest NASA Innovative Advanced Concepts (NIAC) selections feature a variety of exciting concepts
+for planetary exploration.   Meanwhile, Paul Hertz, the head of NASA's astrophysics division,
+announced that Kepler's original science mission—which focused on the search for Earth-like planets
+far beyond our solar system—has concluded. As the crew members of the final space shuttle flight
+hovered over Earth, they discussed the next frontier in space flight with CNN on a Wednesday,
+emphasizing that there is substantial work ahead and a need for global space agencies to
+collaborate.   Additionally, a federal funding request includes $105 million dedicated to boosting
+the study of asteroids. This funding aims to reduce the risk of an asteroid hitting Earth and to
+initiate planning for a mission designed to identify, capture, redirect, and sample a small
+asteroid.
+
+EVALUATION
+================================================================================
+ROUGE-1 Precision : 0.7735
+ROUGE-1 Recall : 0.8092
+ROUGE-1 F1 : 0.7910
+ROUGE-2 Precision : 0.5667
+ROUGE-2 Recall : 0.5930
+ROUGE-2 F1 : 0.5795
+ROUGE-L Precision : 0.5304
+ROUGE-L Recall : 0.5549
+ROUGE-L F1 : 0.5424
+Weighted Rouge Score : 0.6376
+Cosine Similarity : 0.9350
+RMS Error : 0.0184

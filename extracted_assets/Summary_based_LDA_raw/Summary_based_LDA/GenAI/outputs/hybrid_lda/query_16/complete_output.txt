@@ -1,0 +1,68 @@
+USER QUERY
+================================================================================
+COVID-19 and its global impact
+
+INPUT NORMAL LDA SUMMARY
+================================================================================
+Most of the infections have occurred in the Middle East, but a new analysis of three confirmed
+infections in Britain suggests the virus can pass from person to person rather than from animal to
+humans, the CDC said in its Weekly Morbidity and Mortality Report. Also Thursday, authorities in
+Hong Kong ordered the closure of all elementary schools, kindergartens and day care centers in the
+city after 12 students were found to be infected with the virus. The U.S. Department of Health and
+Human Services and the Department of Homeland Security said those agencies have been acting for
+weeks as if Phase 6 were already in effect and no additional measures would be put into effect.
+Aside from the direct consequences, the resurgence of malaria could also harm the fight against
+Ebola because the two have similar symptoms, making it difficult to diagnose the deadly virus, the
+WHO said.
+
+LDA DISCOVERED TOPICS
+================================================================================
+
+Topic 1:
+Keywords: virus, students, thursday, schools, kindergartens, infected, ordered, kong, closure, care
+
+Topic 2:
+Keywords: virus, said, symptoms, similar, resurgence, malaria, making, consequences, ebola, difficult
+
+Topic 3:
+Keywords: virus, said, weeks, security, phase, services, measures, acting, health, additional
+
+Topic 4:
+Keywords: person, infections, effect, department, said, report, occurred, new, middle, mortality
+
+Topic 5:
+Keywords: virus, said, weeks, security, phase, services, measures, acting, health, additional
+
+
+DETECTED TOPIC
+================================================================================
+Topic 4
+
+GENAI GENERATED SUMMARY
+================================================================================
+A new analysis by the Centers for Disease Control and Prevention (CDC), published in its Weekly
+Morbidity and Mortality Report regarding three confirmed infections in Britain, suggests that a
+virus—mostly infecting individuals in the Middle East—can be transmitted from person to person
+rather than strictly from animals to humans.   In response to the virus, authorities in Hong Kong
+ordered the closure of all the city's elementary schools, kindergartens, and day care centers after
+12 students were found to be infected. Meanwhile, the U.S. Department of Health and Human Services
+and the Department of Homeland Security stated that they had been acting for weeks as though Phase 6
+were already in effect, noting that no additional measures would be implemented.  Additionally, the
+World Health Organization (WHO) warned that a resurgence of malaria could negatively impact the
+ongoing fight against Ebola. Because malaria and Ebola share similar symptoms, healthcare providers
+could face significant difficulties in accurately diagnosing the deadly Ebola virus.
+
+EVALUATION
+================================================================================
+ROUGE-1 Precision : 0.6994
+ROUGE-1 Recall : 0.7600
+ROUGE-1 F1 : 0.7284
+ROUGE-2 Precision : 0.5123
+ROUGE-2 Recall : 0.5570
+ROUGE-2 F1 : 0.5338
+ROUGE-L Precision : 0.5706
+ROUGE-L Recall : 0.6200
+ROUGE-L F1 : 0.5942
+Weighted Rouge Score : 0.6188
+Cosine Similarity : 0.9337
+RMS Error : 0.0186
